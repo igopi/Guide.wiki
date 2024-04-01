@@ -88,8 +88,13 @@ Story-related achievement in toggle: 4
  With the help of your newly found Resonance Stone, rid the underground waterway of Poison Bugs and prevent further poison leaks in Cranka.
 ```
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/257137.png">
 
-Treasures Near Home - Before the recital.
+```
+ Treasures Near Home (5)
+ Before the recital
+```
+
 7 treasures to find :
 - Go north before the bridge on the road to Cranka (x1)
 - Water Gate Cabin (x1)
@@ -101,16 +106,20 @@ Story-related achievement in toggle: 1
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/257136.png">
 
 ```
-[The McBain Company Departs on a Journey (10)](https://retroachievements.org/achievement/231883)
-_After the recital, the newly formed McBain Company performs their first piece for the villages as they depart._
+ The McBain Company Departs on a Journey (10)
+ After the recital, the newly formed McBain Company performs their first piece for the villages as they depart.
 ```
-
-The McBain Company Departs on a Journey : Trigger after leaving Racos Palma
 
 Forte Still Sucks at Trumpet but is Good With Kithara - After the recital and before taking the ferry
 Find Gena in Cranka (on a left side of a house) and answer no when she ask to play for her
 
-Professional Troubadours - Before leaving for Pinzel.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/258206.png">
+
+```
+ Professional Troubadours (3)
+ Before leaving for Pinzel
+```
+
 After the recital, when passing by Cranka, go to the stage and perform
 
 Happy Travels - Before taking the ferry
@@ -244,36 +253,8 @@ Vol 2 : before leaving Pinzel, talk to the woman who had lost her child in the i
 
 
 
-    
 
     
-
-
-    
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/257137.png">
-
-<big><pre>
-[Treasures Near Home (5)](https://retroachievements.org/achievement/231884)
-_Open all treasure chests in the areas within Racos Palma and Cranka before the recital._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/257138.png">
-
-<big><pre>
-[New Treasures Near Home (5)](https://retroachievements.org/achievement/231885)
-_[New Game+] Obtain Orbs of Ocean 19 and 20 are available in the areas of Racos Palma and Cranka before the recital._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/258206.png">
-
-<big><pre>
-[Professional Troubadours (3)](https://retroachievements.org/achievement/233031)
-_Receive a tip for a performance in Cranka before leaving for Pinzel._
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/258207.png">
