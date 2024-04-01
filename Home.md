@@ -1,6 +1,6 @@
 # 1) Synopsis 
 
-| Set difficulty| tt |  
+| Set difficulty | tt |  
 | Approximate time to master | tt |
 | Minimum numbers of playthroughs needed | 2 (NG+) |
 | Number of missable achievements | 111 |
