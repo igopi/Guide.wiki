@@ -23,77 +23,82 @@ This step covers all the achievements that can be obtained during the prologue i
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/221135.png">
 
-```
- Una's Solo (3)
- Before delivering the dye to Cranka
-```
+<big><pre>
+[Una's Solo (3)](https://retroachievements.org/achievement/199035)
+_Before delivering the dye to Cranka, see an optional scene with Una playing 'Playful Birds' on piccolo for Forte_
+</pre></big>
+
+**Before delivering the dye to Cranka**
 
 After the bridge on the road to Cranka, go south to trigger the scene
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/221136.png">
 
-```
- Disciple of the Puppet Player (3)
- Before taking the ferry
-```
+<big><pre>
+[Disciple of the Puppet Player (3)](https://retroachievements.org/achievement/199036)
+_Purchase Doll Knight 1 in Cranka_
+</pre></big>
 
-Buy the book in the items shop
+**Before taking the ferry**
+
+Buy the book in the items shop at Cranka
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/221813.png">
 
-```
- Forte Sucks At Trumpet (1)
- Before taking the ferry
-```
+<big><pre>
+[Forte Sucks At Trumpet (1)](https://retroachievements.org/achievement/199692)
+_Have Forte perform for Gena in Cranka_
+</pre></big>
+
+**Before taking the ferry**
 
 Find Gena in Cranka (on a left side of a house) and answer yes when she ask to play for her
-> talk only once to Gena or another achievement will become unavailable 
 
+> talk only once to Gena or another achievement will become unavailable
+
+    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/221814.png">
 
-```
- Performance By The Aspiring Troubadours (3)
- Before leaving Cranka after delivering the dye
-```
+<big><pre>
+[Performance By The Aspiring Troubadours (3)](https://retroachievements.org/achievement/199693)
+_Before leaving Cranka after delivering the dye, have Forte or Una perform on Cranka's stage_
+</pre></big>
+
+**Before leaving Cranka after delivering the dye**
 
 The first time in Cranka, go to the stage and perform 
 
-Story-related achievement in toggle: 4
+Story-related achievement in toggle: 2
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/221816.png">
 
-```
- Delivery Complete (5)
- Return from Cranka and deliver the dye money to Grandma Shela
-```
-
+<big><pre>
+[Delivery Complete (5)](https://retroachievements.org/achievement/199695)
+_Return from Cranka and deliver the dye money to Grandma Shela_
+</pre></big>
+    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/224071.png">
 
-```
- A Magical Map (5)
- Open the chest to find a magic map
-```
+<big><pre>
+[A Magical Map (5)](https://retroachievements.org/achievement/201800)
+_Open the chest to find a magic map_
+</pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/249904.png">
 
-```
- The Power of Purification (5)
- Obtain the Resonance Stone 'Purification'
-```
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/249905.png">
-
-```
- No More Poison Leaks (5)
- With the help of your newly found Resonance Stone, rid the underground waterway of Poison Bugs and prevent further poison leaks in Cranka.
-```
+<big><pre>
+[The Power of Purification (5)](https://retroachievements.org/achievement/225671)
+_Obtain the Resonance Stone 'Purification'_
+</pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/257137.png">
 
-```
- Treasures Near Home (5)
- Before the recital
-```
+<big><pre>
+[Treasures Near Home (5)](https://retroachievements.org/achievement/231884)
+_Open all treasure chests in the areas within Racos Palma and Cranka before the recital._
+</pre></big>
+
+**Before the recital**
 
 7 treasures to find :
 - Go north before the bridge on the road to Cranka (x1)
@@ -101,26 +106,150 @@ Story-related achievement in toggle: 4
 - Lighthouse well (x4)
 - Underway Gateway, after finding the magical map, go south and pass through the wall (x1)
 
-Story-related achievement in toggle: 1
+Story-related achievement in toggle: 2
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/249905.png">
+
+<big><pre>
+[No More Poison Leaks (5)](https://retroachievements.org/achievement/225672)
+_With the help of your newly found Resonance Stone, rid the underground waterway of Poison Bugs and prevent further poison leaks in Cranka._
+</pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/257136.png">
 
-```
- The McBain Company Departs on a Journey (10)
- After the recital, the newly formed McBain Company performs their first piece for the villages as they depart.
-```
+<big><pre>
+[The McBain Company Departs on a Journey (10)](https://retroachievements.org/achievement/231883)
+_After the recital, the newly formed McBain Company performs their first piece for the villages as they depart._
+</pre></big>
 
-Forte Still Sucks at Trumpet but is Good With Kithara - After the recital and before taking the ferry
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/258190.png">
+
+<big><pre>
+[Forte Still Sucks at Trumpet but is Good With Kithara (3)](https://retroachievements.org/achievement/225431)
+_Have Forte play the kithara for Gena after the recital and get a Dotted Ribbon as a reward._
+</pre></big>
+
+**After the recital and before taking the ferry**
+
 Find Gena in Cranka (on a left side of a house) and answer no when she ask to play for her
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/258206.png">
 
-```
- Professional Troubadours (3)
- Before leaving for Pinzel
-```
+<big><pre>
+[Professional Troubadours (3)](https://retroachievements.org/achievement/233031)
+_Receive a tip for a performance in Cranka before leaving for Pinzel._
+</pre></big>
+
+**Before leaving for Pinzel**
 
 After the recital, when passing by Cranka, go to the stage and perform
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/258207.png">
+
+<big><pre>
+[Rock Crashing for Fun and Profit (5)](https://retroachievements.org/achievement/233032)
+_Use Rock Crash on a suspicious looking wall on Chituna Road to find some hidden treasure.  Don't forget to check the backs of the chests!_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/257138.png">
+
+<big><pre>
+[New Treasures Near Home (5)](https://retroachievements.org/achievement/231885)
+_[New Game+] Obtain Orbs of Ocean 19 and 20 are available in the areas of Racos Palma and Cranka before the recital._
+</pre></big>
+
+    
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/259057.png">
+
+<big><pre>
+[Encore! (3)](https://retroachievements.org/achievement/233359)
+_Play any song for Elder Grart and take him up on his offer to peruse his books about the Water Tribe before leaving Pinzel._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/259058.png">
+
+<big><pre>
+[Forte and His Well Mannered Fans (5)](https://retroachievements.org/achievement/233360)
+_After obtaining a passport and both the visas, Forte has an interesting performance for his fans before departing._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/259515.png">
+
+<big><pre>
+[The First Part of Another Adventure (5)](https://retroachievements.org/achievement/233776)
+_[Special Scenario] Complete the 'Capital Road Monster' special scenario for the first time._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/259516.png">
+
+<big><pre>
+[Adventures of the Past (1)](https://retroachievements.org/achievement/233777)
+_[Special Scenario] Transfer data from A Tear of Vermillion to gain access to extras available at the Tuning Fork Shrine._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/259517.png">
+
+<big><pre>
+[Adventures of the Future (1)](https://retroachievements.org/achievement/233778)
+_[Special Scenario] Transfer data from Prophecy of the Moonlight Witch to gain access to extras available at the Tuning Fork Shrine._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/259519.png">
+
+<big><pre>
+[The Lady Bandit Fails Again (5)](https://retroachievements.org/achievement/233780)
+_[Special Scenario] Complete the 'Battle on Ship' scenario for the first time._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/262925.png">
+
+<big><pre>
+[Purifying the Waters Once More (5)](https://retroachievements.org/achievement/236976)
+_[Special Scenario] Complete the 'Scotia Shrine' scenario for the first time._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/263185.png">
+
+<big><pre>
+[Blue Knight (3)](https://retroachievements.org/achievement/237121)
+_Perform in the bar in Fargot and receive Doll Knight 2 as a tip._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/263186.png">
+
+<big><pre>
+[Intoxicated by a Sailor's Wine (5)](https://retroachievements.org/achievement/237122)
+_Reunite mother and daughter in Pinzel and get Fred Book 2 as a reward._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/263299.png">
+
+<big><pre>
+[Enjoy the Chili Peppers! (5)](https://retroachievements.org/achievement/237216)
+_Defeat Jiri and the other bandits._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/263300.png">
+
+<big><pre>
+[The True Start of their Trip (5)](https://retroachievements.org/achievement/237217)
+_Board My Stomach and depart for the end of the prologue._
+</pre></big>
+ 
 
 Happy Travels - Before taking the ferry
 After the recital, go find Dorso next to the water gate cabin
