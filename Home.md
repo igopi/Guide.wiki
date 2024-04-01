@@ -270,68 +270,152 @@ _[Special Scenario] Transfer data from Prophecy of the Moonlight Witch to gain a
 ### Step 2 : chapter 1
 This step covers all the achievements that can be obtained during chapter 1 in chronological order of when you can first get them. There are a total of thirteen missable achievements
 
-Music is the Best Medicine
-Cure the seasickness of the passengers of the Stomach so everyone arrives safe and healthy to Trim.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/263537.png">
 
-On the Way Back from the Capital
-Purchase Doll Knight 3 in Trim.
+<big><pre>
+[Music is the Best Medicine (3)](https://retroachievements.org/achievement/237502)
+_Cure the seasickness of the passengers of the Stomach so everyone arrives safe and healthy to Trim._
+</pre></big>
 
-The Truth is in the Right Eyes
-Find the Resonance Stone 'Mind's Eye.'
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/263680.png">
 
-Closed Minds
-The McBain Company, joined by Shao and Rachel perform 'Open Your Mind' for the first time for a small audience.
+<big><pre>
+[On the Way Back from the Capital (3)](https://retroachievements.org/achievement/237597)
+_Purchase Doll Knight 3 in Trim._
+</pre></big>
 
-A Solo Performance
-Give a private performance to Jilia while working your part time job in Viento. Note: This must be done while Forte is alone.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/263782.png">
 
-Scared By the Tiny Rats
-Rescue the hostages from the Aquaharp Cave
+<big><pre>
+[The Truth is in the Right Eyes (5)](https://retroachievements.org/achievement/237750)
+_Find the Resonance Stone 'Mind's Eye.'_
+</pre></big>
 
-Dissonant Water Melody
-Find the Resonance Stone of Water
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/264077.png">
 
-Taking out Pigeons and Roses
-After rescuing the hostages, get Fred Book 3 from Anessa.
+<big><pre>
+[Closed Minds (3)](https://retroachievements.org/achievement/238001)
+_The McBain Company, joined by Shao and Rachel perform 'Open Your Mind' for the first time for a small audience._
+</pre></big>
 
-A Moral Deed
-Obtain Doll Knight 4 after giving Lebis a Cure Bottle M.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/277256.png">
 
-A Tribute to the Past
-Find a stone monument left by Leone before arriving to Bozerl.
+<big><pre>
+[A Solo Performance (5)](https://retroachievements.org/achievement/250603)
+_Give a private performance to Jilia while working your part time job in Viento.  Note: This must be done while Forte is alone._
+</pre></big>
 
-The Girl With Sky Blue Eyes
-Purchase Doll Knight 5 at the Hilltop Tavern
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/264794.png">
 
-The Righteous Troubadours
-Help Rayzen and gain the Resonance Stone of Life
+<big><pre>
+[Scared By the Tiny Rats (5)](https://retroachievements.org/achievement/238557)
+_Rescue the hostages from the Aquaharp Cave_
+</pre></big>
 
-Treasures and a Beautiful View
-Obtain all treasures from reaching Fargot to before entering Bozerl, including Orbs of Ocean.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/264795.png">
 
-Showing off His Wisdom
-Obtain Fred Book 4 from Excy in Bozerl
+<big><pre>
+[Dissonant Water Melody (5)](https://retroachievements.org/achievement/238558)
+_Find the Resonance Stone of Water_
+</pre></big>
 
-A Chance to Perform Again!
-After hearing about Altos' sister, speak with Ms. Rupthya and get a chance to perform for a reward. Any song chosen is fine.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/264796.png">
 
-Thanks Little Mouse!
-Find the mouse that helped the party before heading off to the Quarry.
+<big><pre>
+[Taking out Pigeons and Roses (3)](https://retroachievements.org/achievement/238559)
+_After rescuing the hostages, get Fred Book 3 from Anessa._
+</pre></big>
 
-Went Too Easy on Her
-Beat Boss Dunk with Una. NG+ not allowed.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/265039.png">
 
-A Troubadour's Hidden Talents
-Beat Boss Dunk with any character.
+<big><pre>
+[A Moral Deed (5)](https://retroachievements.org/achievement/238806)
+_Obtain Doll Knight 4 after giving Lebis a Cure Bottle M._
+</pre></big>
 
-The Secret Weapon
-Altos teams up with the party and they come up with an idea to deal with the Swing Gang.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/265711.png">
 
-Treasures of the Quarries
-Obtain all treasures in Shmarkasta, the Quarry and the Old Quarry including Orbs of Ocean that don't require NG+.
+<big><pre>
+[A Tribute to the Past (3)](https://retroachievements.org/achievement/239411)
+_Find a stone monument left by Leone before arriving to Bozerl._
+</pre></big>
 
-Two Resonance Stones for Dealing With One Gang
-Defeat the Swing Gang, obtain the Resonance Stones of 'Earth' and 'Lullaby' and complete chapter 1.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/265696.png">
+
+<big><pre>
+[The Girl With Sky Blue Eyes (3)](https://retroachievements.org/achievement/239410)
+_Purchase Doll Knight 5 at the Hilltop Tavern_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/265712.png">
+
+<big><pre>
+[The Righteous Troubadours (5)](https://retroachievements.org/achievement/239412)
+_Help Rayzen and gain the Resonance Stone of Life_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/265038.png">
+
+<big><pre>
+[Treasures and a Beautiful View (10)](https://retroachievements.org/achievement/238803)
+_Obtain all treasures from reaching Fargot to before entering Bozerl, including Orbs of Ocean._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/266575.png">
+
+<big><pre>
+[Showing off His Wisdom (3)](https://retroachievements.org/achievement/240082)
+_Obtain Fred Book 4 from Excy in Bozerl_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/266578.png">
+
+<big><pre>
+[A Chance to Perform Again! (3)](https://retroachievements.org/achievement/240085)
+_After hearing about Altos' sister, speak with Ms. Rupthya and get a chance to perform for a reward.  Any song chosen is fine._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/266579.png">
+
+<big><pre>
+[Thanks Little Mouse! (3)](https://retroachievements.org/achievement/240086)
+_Find the mouse that helped the party before heading off to the Quarry._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/266580.png">
+
+<big><pre>
+[Went Too Easy on Her (5)](https://retroachievements.org/achievement/240087)
+_Beat Boss Dunk with Una. NG+ not allowed._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/266581.png">
+
+<big><pre>
+[A Troubadour's Hidden Talents (5)](https://retroachievements.org/achievement/240088)
+_Beat Boss Dunk with any character._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/266861.png">
+
+<big><pre>
+[The Secret Weapon (5)](https://retroachievements.org/achievement/240314)
+_Altos teams up with the party and they come up with an idea to deal with the Swing Gang._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/267149.png">
+
+<big><pre>
+[Treasures of the Quarries (5)](https://retroachievements.org/achievement/240558)
+_Obtain all treasures in Shmarkasta, the Quarry and the Old Quarry including Orbs of Ocean that don't require NG+._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/267150.png">
+
+<big><pre>
+[Two Resonance Stones for Dealing With One Gang (10)](https://retroachievements.org/achievement/240559)
+_Defeat the Swing Gang, obtain the Resonance Stones of 'Earth' and 'Lullaby' and complete chapter 1._
+</pre></big>
 
 # Collectible
 ## Book : Doll Knight
@@ -462,39 +546,6 @@ _Defeat Jiri and the other bandits._
 [The True Start of their Trip (5)](https://retroachievements.org/achievement/237217)
 _Board My Stomach and depart for the end of the prologue._
 </pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/263537.png">
-
-<big><pre>
-[Music is the Best Medicine (3)](https://retroachievements.org/achievement/237502)
-_Cure the seasickness of the passengers of the Stomach so everyone arrives safe and healthy to Trim._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/263680.png">
-
-<big><pre>
-[On the Way Back from the Capital (3)](https://retroachievements.org/achievement/237597)
-_Purchase Doll Knight 3 in Trim._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/263782.png">
-
-<big><pre>
-[The Truth is in the Right Eyes (5)](https://retroachievements.org/achievement/237750)
-_Find the Resonance Stone 'Mind's Eye.'_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/264077.png">
-
-<big><pre>
-[Closed Minds (3)](https://retroachievements.org/achievement/238001)
-_The McBain Company, joined by Shao and Rachel perform 'Open Your Mind' for the first time for a small audience._
-</pre></big>
-
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/264365.png">
 
@@ -504,139 +555,11 @@ _[Special Scenario] Complete the 'Idun Shrine' scenario for the first time._
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/264794.png">
-
-<big><pre>
-[Scared By the Tiny Rats (5)](https://retroachievements.org/achievement/238557)
-_Rescue the hostages from the Aquaharp Cave_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/264795.png">
-
-<big><pre>
-[Dissonant Water Melody (5)](https://retroachievements.org/achievement/238558)
-_Find the Resonance Stone of Water_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/264796.png">
-
-<big><pre>
-[Taking out Pigeons and Roses (3)](https://retroachievements.org/achievement/238559)
-_After rescuing the hostages, get Fred Book 3 from Anessa._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/265038.png">
-
-<big><pre>
-[Treasures and a Beautiful View (10)](https://retroachievements.org/achievement/238803)
-_Obtain all treasures from reaching Fargot to before entering Bozerl, including Orbs of Ocean._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/265039.png">
-
-<big><pre>
-[A Moral Deed (5)](https://retroachievements.org/achievement/238806)
-_Obtain Doll Knight 4 after giving Lebis a Cure Bottle M._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/265696.png">
-
-<big><pre>
-[The Girl With Sky Blue Eyes (3)](https://retroachievements.org/achievement/239410)
-_Purchase Doll Knight 5 at the Hilltop Tavern_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/265711.png">
-
-<big><pre>
-[A Tribute to the Past (3)](https://retroachievements.org/achievement/239411)
-_Find a stone monument left by Leone before arriving to Bozerl._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/265712.png">
-
-<big><pre>
-[The Righteous Troubadours (5)](https://retroachievements.org/achievement/239412)
-_Help Rayzen and gain the Resonance Stone of Life_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/266575.png">
-
-<big><pre>
-[Showing off His Wisdom (3)](https://retroachievements.org/achievement/240082)
-_Obtain Fred Book 4 from Excy in Bozerl_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/266578.png">
-
-<big><pre>
-[A Chance to Perform Again! (3)](https://retroachievements.org/achievement/240085)
-_After hearing about Altos' sister, speak with Ms. Rupthya and get a chance to perform for a reward.  Any song chosen is fine._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/266579.png">
-
-<big><pre>
-[Thanks Little Mouse! (3)](https://retroachievements.org/achievement/240086)
-_Find the mouse that helped the party before heading off to the Quarry._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/266580.png">
-
-<big><pre>
-[Went Too Easy on Her (5)](https://retroachievements.org/achievement/240087)
-_Beat Boss Dunk with Una. NG+ not allowed._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/266581.png">
-
-<big><pre>
-[A Troubadour's Hidden Talents (5)](https://retroachievements.org/achievement/240088)
-_Beat Boss Dunk with any character._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/266861.png">
-
-<big><pre>
-[The Secret Weapon (5)](https://retroachievements.org/achievement/240314)
-_Altos teams up with the party and they come up with an idea to deal with the Swing Gang._
-</pre></big>
-
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/266967.png">
 
 <big><pre>
 [Checking it Twice (5)](https://retroachievements.org/achievement/240412)
 _[New Game+] Obtain the Orb of Ocean 103 in a chest in the Old Quarry._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/267149.png">
-
-<big><pre>
-[Treasures of the Quarries (5)](https://retroachievements.org/achievement/240558)
-_Obtain all treasures in Shmarkasta, the Quarry and the Old Quarry including Orbs of Ocean that don't require NG+._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/267150.png">
-
-<big><pre>
-[Two Resonance Stones for Dealing With One Gang (10)](https://retroachievements.org/achievement/240559)
-_Defeat the Swing Gang, obtain the Resonance Stones of 'Earth' and 'Lullaby' and complete chapter 1._
 </pre></big>
 
     
@@ -1064,12 +987,6 @@ _Purchase Doll Knight 14 in Marcha._
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/277256.png">
-
-<big><pre>
-[A Solo Performance (5)](https://retroachievements.org/achievement/250603)
-_Give a private performance to Jilia while working your part time job in Viento.  Note: This must be done while Forte is alone._
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/277257.png">
