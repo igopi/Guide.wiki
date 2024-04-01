@@ -145,6 +145,17 @@ _Receive a tip for a performance in Cranka before leaving for Pinzel._
 
 After the recital, when passing by Cranka, go to the stage and perform
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/277257.png">
+
+<big><pre>
+[Happy Travels (3)](https://retroachievements.org/achievement/250604)
+_Give a performance to Dorso in Cranka before leaving on the ferry and gain the score Happy Traveler._
+</pre></big>
+
+**Before taking the ferry**
+
+After the recital, go find Dorso next to the water gate cabin
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/258207.png">
 
 <big><pre>
@@ -152,17 +163,10 @@ After the recital, when passing by Cranka, go to the stage and perform
 _Use Rock Crash on a suspicious looking wall on Chituna Road to find some hidden treasure.  Don't forget to check the backs of the chests!_
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/257138.png">
+**Before taking the ferry**
 
-<big><pre>
-[New Treasures Near Home (5)](https://retroachievements.org/achievement/231885)
-_[New Game+] Obtain Orbs of Ocean 19 and 20 are available in the areas of Racos Palma and Cranka before the recital._
-</pre></big>
+First screen on the road between Cranka and Pinzel, go north before the exit and trigger McBain Rock Crashing, 3 treasure to find, the third is behind the middle treasure chest
 
-    
-
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/259057.png">
 
 <big><pre>
@@ -170,15 +174,73 @@ _[New Game+] Obtain Orbs of Ocean 19 and 20 are available in the areas of Racos 
 _Play any song for Elder Grart and take him up on his offer to peruse his books about the Water Tribe before leaving Pinzel._
 </pre></big>
 
-    
+**Before leaving Pinzel**
+
+Go find Elder Grart in the opera house of Pinzel (north between the two embassies) and perform for him. Then go to the house west of the fountain and read a book on the bookshelf 
+
+Story-related achievement in toggle: 1
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/259058.png">
 
 <big><pre>
 [Forte and His Well Mannered Fans (5)](https://retroachievements.org/achievement/233360)
 _After obtaining a passport and both the visas, Forte has an interesting performance for his fans before departing._
 </pre></big>
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/257138.png">
+
+<big><pre>
+[Two for the road (5)](https://retroachievements.org/achievement/231885)
+_[New Game+] Obtain Orbs of Ocean 19 and 20 are available in the areas of Racos Palma and Cranka before the recital._
+</pre></big>
+
+**Before taking the ferry**
+
+2 treasures to find :
+- in Pinzel, a chest is hidden by the roof in the northwestern corner of the opera house
+- a chest in the road between Pinzel and Fargot 
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/263186.png">
+
+<big><pre>
+[Intoxicated by a Sailor's Wine (5)](https://retroachievements.org/achievement/237122)
+_Reunite mother and daughter in Pinzel and get Fred Book 2 as a reward._
+</pre></big>  
+
+**Before taking the ferry**
+
+Before leaving Pinzel, talk to the woman who had lost her child in the inn, then in Fargot talk to the girl in front of the bar, then talk again to the woman in Pinzel inn  
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/263185.png">
+
+<big><pre>
+[Blue Knight (3)](https://retroachievements.org/achievement/237121)
+_Perform in the bar in Fargot and receive Doll Knight 2 as a tip._
+</pre></big>
+
+**Before taking the ferry**
+
+Go to the stage in the bar at Fargot and perform
+
+Story-related achievement in toggle: 2
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/263299.png">
+
+<big><pre>
+[Enjoy the Chili Peppers! (5)](https://retroachievements.org/achievement/237216)
+_Defeat Jiri and the other bandits._
+</pre></big>
 
     
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/263300.png">
+
+<big><pre>
+[The True Start of their Trip (5)](https://retroachievements.org/achievement/237217)
+_Board My Stomach and depart for the end of the prologue._
+</pre></big>
+
+Before taking the ferry you can also unlock the following achievements at the tune forking shine :
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/259515.png">
 
 <big><pre>
@@ -202,88 +264,6 @@ _[Special Scenario] Transfer data from A Tear of Vermillion to gain access to ex
 _[Special Scenario] Transfer data from Prophecy of the Moonlight Witch to gain access to extras available at the Tuning Fork Shrine._
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/259519.png">
-
-<big><pre>
-[The Lady Bandit Fails Again (5)](https://retroachievements.org/achievement/233780)
-_[Special Scenario] Complete the 'Battle on Ship' scenario for the first time._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/262925.png">
-
-<big><pre>
-[Purifying the Waters Once More (5)](https://retroachievements.org/achievement/236976)
-_[Special Scenario] Complete the 'Scotia Shrine' scenario for the first time._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/263185.png">
-
-<big><pre>
-[Blue Knight (3)](https://retroachievements.org/achievement/237121)
-_Perform in the bar in Fargot and receive Doll Knight 2 as a tip._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/263186.png">
-
-<big><pre>
-[Intoxicated by a Sailor's Wine (5)](https://retroachievements.org/achievement/237122)
-_Reunite mother and daughter in Pinzel and get Fred Book 2 as a reward._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/263299.png">
-
-<big><pre>
-[Enjoy the Chili Peppers! (5)](https://retroachievements.org/achievement/237216)
-_Defeat Jiri and the other bandits._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/263300.png">
-
-<big><pre>
-[The True Start of their Trip (5)](https://retroachievements.org/achievement/237217)
-_Board My Stomach and depart for the end of the prologue._
-</pre></big>
- 
-
-Happy Travels - Before taking the ferry
-After the recital, go find Dorso next to the water gate cabin
-
-Rock Crashing for Fun and Profit - Before taking the ferry
-First screen on the road between Cranka and Pinzel, go north before the exit and trigger McBain Rock Crashing, 3 treasure to find, the third is behind the middle treasure chest
-
-Encore! - Before leaving Pinzel.
-Go find Elder Grart in the opera house of Pinzel (north between the two embassies) and perform for him. Then go to the house west of the fountain and read a book on the bookshelf 
-
-Story-related achievement in toggle: 1
-
-Forte and His Well Mannered Fans : Trigger after leaving Pinzel 
-
-Two for the Road - Before taking the ferry
-2 treasures to find :
-- in Pinzel, a chest is hidden by the roof in the northwestern corner of the opera house
-- a chest in the road between Pinzel and Fargot 
-
-Intoxicated by a Sailor's Wine - Before taking the ferry
-Before leaving Pinzel, talk to the woman who had lost her child in the inn, then in Fargot talk to the girl in front of the bar, then talk again to the woman in Pinzel inn
-
-Blue Knight - Before taking the ferry
-Go to the stage in the bar at Fargot and perform
-
-Story-related achievement in toggle: 2
-
-Enjoy the Chili Peppers! : Trigger after defeating the bandits
-The True Start of their Trip : Trigger when taking the ferry
-
-Before taking the ferry you can also unlock the following achievements at the tune forking shine :
-Adventures of the Past : Transfer data from A Tear of Vermillion
-Adventures of the Future : Transfer data from Prophecy of the Moonlight Witch
-The First Part of Another Adventure : Complete Capital Road Monster scenario
 
 ### Step 2 : chapter 1
 This step covers all the achievements that can be obtained during chapter 1 in chronological order of when you can first get them. There are a total of thirteen missable achievements
