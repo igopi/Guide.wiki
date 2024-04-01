@@ -98,6 +98,13 @@ Treasures Near Home - Before the recital.
 
 Story-related achievement in toggle: 1
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/257136.png">
+
+```
+[The McBain Company Departs on a Journey (10)](https://retroachievements.org/achievement/231883)
+_After the recital, the newly formed McBain Company performs their first piece for the villages as they depart._
+```
+
 The McBain Company Departs on a Journey : Trigger after leaving Racos Palma
 
 Forte Still Sucks at Trumpet but is Good With Kithara - After the recital and before taking the ferry
@@ -243,12 +250,6 @@ Vol 2 : before leaving Pinzel, talk to the woman who had lost her child in the i
 
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/257136.png">
-
-<big><pre>
-[The McBain Company Departs on a Journey (10)](https://retroachievements.org/achievement/231883)
-_After the recital, the newly formed McBain Company performs their first piece for the villages as they depart._
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/257137.png">
