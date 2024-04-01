@@ -422,6 +422,7 @@ _Defeat the Swing Gang, obtain the Resonance Stones of 'Earth' and 'Lullaby' and
 
 **Prelude**
 Vol 1 : Purchase at the items shop at Cranka
+
 Vol 2 : perform at the bar in Fargot
 
 **Chapter 1**
@@ -430,6 +431,7 @@ Vol 2 : perform at the bar in Fargot
 
 **Prelude**
 Vol 1 : found in a chest in the lighthouse well
+
 Vol 2 : before leaving Pinzel, talk to the woman who had lost her child in the inn, then in Fargot talk to the girl in front of the bar, then talk again to the woman in Pinzel inn
 
 **Chapter 1**
@@ -437,12 +439,12 @@ Vol 2 : before leaving Pinzel, talk to the woman who had lost her child in the i
 ## Orb of ocean
 
 **Prelude**
-14 : search twice the chest at water gate cabin
-1 : search behind the chest at water gate cabin
-2 : in Pinzel, a chest is hidden by the roof in the northwestern corner of the opera house
-10 : a chest in the sunbarl road
-3 : chest where you fought the bandits in Fargot 
-17 : search again in the chest where you fought the bandits in Fargot 
+14 : search twice the chest at water gate cabin. 
+1 : search behind the chest at water gate cabin. 
+2 : in Pinzel, a chest is hidden by the roof in the northwestern corner of the opera house. 
+10 : a chest in the sunbarl road. 
+3 : chest where you fought the bandits in Fargot. 
+17 : search again in the chest where you fought the bandits in Fargot. 
 
 **Chapter 1**
 
