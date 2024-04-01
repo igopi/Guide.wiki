@@ -1,5 +1,7 @@
 # 1) Synopsis 
 
+|   |   |
+|:--|:--|
 | Set difficulty | tt |  
 | Approximate time to master | tt |
 | Minimum numbers of playthroughs needed | 2 (NG+) |
