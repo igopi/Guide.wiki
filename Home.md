@@ -270,6 +270,8 @@ _[Special Scenario] Transfer data from Prophecy of the Moonlight Witch to gain a
 ### Step 2 : chapter 1
 This step covers all the achievements that can be obtained during chapter 1 in chronological order of when you can first get them. There are a total of thirteen missable achievements
 
+Story-related achievement in toggle: 1
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/263537.png">
 
 <big><pre>
@@ -283,6 +285,8 @@ _Cure the seasickness of the passengers of the Stomach so everyone arrives safe 
 [On the Way Back from the Capital (3)](https://retroachievements.org/achievement/237597)
 _Purchase Doll Knight 3 in Trim._
 </pre></big>
+
+Story-related achievement in toggle: 2
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/263782.png">
 
