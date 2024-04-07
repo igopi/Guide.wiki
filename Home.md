@@ -286,6 +286,10 @@ _Cure the seasickness of the passengers of the Stomach so everyone arrives safe 
 _Purchase Doll Knight 3 in Trim._
 </pre></big>
 
+**Before arriving in Borzel**
+
+Buy the doll knight at the items shop
+
 Story-related achievement in toggle: 2
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/263782.png">
@@ -309,6 +313,12 @@ _The McBain Company, joined by Shao and Rachel perform 'Open Your Mind' for the 
 _Give a private performance to Jilia while working your part time job in Viento.  Note: This must be done while Forte is alone._
 </pre></big>
 
+**Before resolving the conflict with the rats**
+
+After receiving your task, go to the house south of the manor and speak to Jilia
+
+Story-related achievement in toggle: 2
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/264794.png">
 
 <big><pre>
@@ -330,12 +340,20 @@ _Find the Resonance Stone of Water_
 _After rescuing the hostages, get Fred Book 3 from Anessa._
 </pre></big>
 
+**Before leaving the town**
+
+After receiving the reward, go back to the manor and speak to Anessa
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/265039.png">
 
 <big><pre>
 [A Moral Deed (5)](https://retroachievements.org/achievement/238806)
 _Obtain Doll Knight 4 after giving Lebis a Cure Bottle M._
 </pre></big>
+
+**Before the recital**
+
+Talk to the old man in the Kantus’s tavern
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/265711.png">
 
@@ -344,12 +362,22 @@ _Obtain Doll Knight 4 after giving Lebis a Cure Bottle M._
 _Find a stone monument left by Leone before arriving to Bozerl._
 </pre></big>
 
+**Before arriving to Bozerl**
+
+When arriving at the Hilltop Tavern, go to the north western side of the tavern
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/265696.png">
 
 <big><pre>
 [The Girl With Sky Blue Eyes (3)](https://retroachievements.org/achievement/239410)
 _Purchase Doll Knight 5 at the Hilltop Tavern_
 </pre></big>
+
+**Before arriving to Bozerl**
+
+Purchase the book at the items shop in Hilltop Tavern 
+
+Story-related achievement in toggle: 1
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/265712.png">
 
@@ -365,12 +393,20 @@ _Help Rayzen and gain the Resonance Stone of Life_
 _Obtain all treasures from reaching Fargot to before entering Bozerl, including Orbs of Ocean._
 </pre></big>
 
+**Before arriving to Bozerl**
+
+There is a total of 39 treasure to find 
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/266575.png">
 
 <big><pre>
 [Showing off His Wisdom (3)](https://retroachievements.org/achievement/240082)
 _Obtain Fred Book 4 from Excy in Bozerl_
 </pre></big>
+
+**Before leaving for the quarry**
+
+Talk to the girl in front of the house at the right of the items shop
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/266578.png">
 
@@ -379,6 +415,10 @@ _Obtain Fred Book 4 from Excy in Bozerl_
 _After hearing about Altos' sister, speak with Ms. Rupthya and get a chance to perform for a reward.  Any song chosen is fine._
 </pre></big>
 
+**Before leaving for the quarry**
+
+Talk to the girl inside the house at the right of the items shop after hearing about Altos’ sister 
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/266579.png">
 
 <big><pre>
@@ -386,12 +426,20 @@ _After hearing about Altos' sister, speak with Ms. Rupthya and get a chance to p
 _Find the mouse that helped the party before heading off to the Quarry._
 </pre></big>
 
+**Before leaving for the quarry**
+
+Talk to the mouse on the left side of the tavern
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/266580.png">
 
 <big><pre>
 [Went Too Easy on Her (5)](https://retroachievements.org/achievement/240087)
 _Beat Boss Dunk with Una. NG+ not allowed._
 </pre></big>
+
+Choose Una to beat Boss Dunk
+
+Story-related achievement in toggle: 2
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/266581.png">
 
@@ -413,6 +461,12 @@ _Altos teams up with the party and they come up with an idea to deal with the Sw
 [Treasures of the Quarries (5)](https://retroachievements.org/achievement/240558)
 _Obtain all treasures in Shmarkasta, the Quarry and the Old Quarry including Orbs of Ocean that don't require NG+._
 </pre></big>
+
+**Before finishing chapter 1**
+
+There is a total of 15 treasures to find 
+
+Story-related achievement in toggle: 1
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/267150.png">
 
