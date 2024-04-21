@@ -268,7 +268,7 @@ _[Special Scenario] Transfer data from Prophecy of the Moonlight Witch to gain a
 
 
 ### Step 2 : chapter 1
-This step covers all the achievements that can be obtained during chapter 1 in chronological order of when you can first get them. There are a total of thirteen missable achievements
+This step covers all the achievements that can be obtained during chapter 1 in chronological order of when you can first get them. There are a total of twelve missable achievements
 
 Story-related achievement in toggle: 1
 
@@ -395,7 +395,18 @@ _Obtain all treasures from reaching Fargot to before entering Bozerl, including 
 
 **Before arriving to Bozerl**
 
-There is a total of 39 treasure to find 
+There is a total of 39 treasure to find : 
+- Monsoon Road, 1st screen : 4 chest + 1 behind a chest (5/39)
+- Glysis Cave : 3 chests (8/39)
+- Forest Road, south west at the first screen : 1 chest (9/39)
+- Forest Road, 1st screen : 1 chest (10/39)
+- Forest Road, 2nd screen : 1 chest (11/39)
+- Monsoon Road : 5 chests (16/39)
+- Arbencottle, 1st screen : 7 chests + 1 search again in a chest (24/39)
+- Aquaharp Cave : 1 chest (25/39)
+- Arbencottle, road to Hilltop Tavern : 9 chests (34/39)
+- Arbencottle, after checkpoint : 1 chest (35/39)
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/266575.png">
 
@@ -464,7 +475,13 @@ _Obtain all treasures in Shmarkasta, the Quarry and the Old Quarry including Orb
 
 **Before finishing chapter 1**
 
-There is a total of 15 treasures to find 
+There is a total of 15 treasures to find : 
+- Shmarkasta, 1st screen : 1 chest + 1 behind (2/15)
+- Shmarkasta, 2nd screen : 1 chest (3/15)
+- Mineshaft,lower level : 3 chests (6/15)
+- Mineshaft, upper level : 4 chests (10/15)
+- Old quarry : 4 chests (14/15)
+
 
 Story-related achievement in toggle: 1
 
@@ -474,6 +491,296 @@ Story-related achievement in toggle: 1
 [Two Resonance Stones for Dealing With One Gang (10)](https://retroachievements.org/achievement/240559)
 _Defeat the Swing Gang, obtain the Resonance Stones of 'Earth' and 'Lullaby' and complete chapter 1._
 </pre></big>
+
+### Step 3 : chapter 2
+
+This step covers all the achievements that can be obtained during chapter 2 in chronological order of when you can first get them. There are a total of ten missable achievements
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/267154.png">
+
+<big><pre>
+[The Worry of the Princess (3)](https://retroachievements.org/achievement/240561)
+_Help a fellow guest out and trade 30 gent for Doll Knight 6._
+</pre></big>
+
+**Before arriving in Dogarna**
+
+Buy at the inn in the checkpoint
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/268300.png">
+
+<big><pre>
+[Not So Peaceful Days (3)](https://retroachievements.org/achievement/241815)
+_Find Doll Knight 7 in a chest on a secret path._
+</pre></big>
+
+**Before leaving Dogarna**
+
+Find the secret path in the right wall in Dogarna
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/268360.png">
+
+<big><pre>
+[A Weird Place to Hide a Key (3)](https://retroachievements.org/achievement/241853)
+_Find a Spare Key hiding in a weird place in Dogarna._
+</pre></big>
+
+**Before leaving Dogarna**
+
+Find the secret path in the left wall in Dogarna
+
+
+Story-related achievement in toggle: 2
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/268301.png">
+
+<big><pre>
+[The Brave but Foolish Viscount (5)](https://retroachievements.org/achievement/241816)
+_Save Viscount Egool from the monsters._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/268359.png">
+
+<big><pre>
+[As Safe as a Cave Can Be (5)](https://retroachievements.org/achievement/241852)
+_After rescuing Uto, defeat the monster that is threatening travelers in the Cave Path._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/268361.png">
+
+<big><pre>
+[Treasures of the Paths (10)](https://retroachievements.org/achievement/241854)
+_Obtain all treasure in Borazone Road, the Levanpasso and the Cave Path including any non-NG+ Orbs of Ocean.   Must use Rock Crash and find the Spare Key to get all of them._
+</pre></big>
+
+**Before Envorin**
+
+11 treasures to find : 
+- Borazone road, 2nd screen, 2 chests (2/11)
+- Borazone road, 3rd screen, 1 chest (3/11)
+- Borazone road, 4th screen, 1 chest (4/11)
+- Cave path, use the spare key for 1 chest (5/11)
+- Cave path, 2 chests (7/11)
+- Levanpasso, 2nd part, 1st screen, 1 chest (8/11)
+- Levanpasso, 2nd part, 3rd screen, 3 chests, double check one and secret path near the left treasure (11/11)
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/268658.png">
+
+<big><pre>
+[Chased by a Catapult (3)](https://retroachievements.org/achievement/242126)
+_Obtain Fred Book 5 from Matia in Envorin._
+</pre></big>
+
+**Before leaving Envorin**
+
+First left house at the entrance 
+
+Story-related achievement in toggle: 1
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/269396.png">
+
+<big><pre>
+[A Promotion with Ulterior Motives (5)](https://retroachievements.org/achievement/242700)
+_After giving bread to all possible residents of Envorin, put on a show to promote Edger's Bakery._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/271081.png">
+
+<big><pre>
+[Rock Crashing for Hidden Loot (10)](https://retroachievements.org/achievement/244180)
+_Use Rock Crash to open up a hidden cave and then obtain all the treasure within it and on Ezna Road from the cave.  This includes two Orb of Oceans._
+</pre></big>
+
+**Before taking the ferry**
+
+12 treasures to find in the hidden cave : 
+- 4 chests in the cave (4/12)
+- 3 chests in the 1st secret path near the left at the entrance (7/12)
+- 5 chests in the 2nd secret path in the south wall of the 1st (12/12)
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/271145.png">
+
+<big><pre>
+[What Shivers the Dark (3)](https://retroachievements.org/achievement/244258)
+_Purchase Doll Knight 8 in Mooth._
+</pre></big>
+
+** Before taking the ferry**
+
+Purchase at the tools shop
+
+Story-related achievement in toggle: 2
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/271259.png">
+
+<big><pre>
+[The Importance of Technique (5)](https://retroachievements.org/achievement/244441)
+_Get the Resonance Stone Technique._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/272233.png">
+
+<big><pre>
+[Down With Ye Scurvy Pirates! (5)](https://retroachievements.org/achievement/245496)
+_Teach the vulgar sailors running the ferry at Mooth a lesson._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/271145.png">
+
+<big><pre>
+[An Afternoon in the Small Palace (3)](https://retroachievements.org/achievement/246122)
+_Purchase Doll Knight 9 on Ryutom Island._
+</pre></big>
+
+**Before leaving for the buffet**
+
+Purchase in the tools shop
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273605.png">
+
+<big><pre>
+[Treasures of the Island (5)](https://retroachievements.org/achievement/247058)
+_Find all the treasure scattered around on Ryutom Island._
+</pre></big>
+
+**Before leaving for the buffet**
+
+5 treasures to find :
+- 1 chest after disembarking (1/5)
+- 1 chest next to your room (2/5)
+- 1 chest in the roof of the same house (3/5)
+- 1 chest in the right side of the island (4/5)
+- 1 chest in the casino, statue near the entrance of the port (5/5)
+
+Story-related achievement in toggle: 2
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/272934.png">
+
+<big><pre>
+[Broken Ties (5)](https://retroachievements.org/achievement/246123)
+_Obtain the Resonance Stone Bind._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273164.png">
+
+<big><pre>
+[Bet They'll Go Down Fast (5)](https://retroachievements.org/achievement/246375)
+_Give the vulgar sailors a much needed second beating._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273165.png">
+
+<big><pre>
+[A Small Pain (3)](https://retroachievements.org/achievement/246376)
+_Obtain Doll Knight 10 from Argus on Ryutom Island._
+</pre></big>
+
+**Before spying on Rish**
+
+Talk to Argus in the room south of yours
+
+Story-related achievement in toggle: 2
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273166.png">
+
+<big><pre>
+[Three Times the Beating (5)](https://retroachievements.org/achievement/246377)
+_Defeat the pirates...again._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273167.png">
+
+<big><pre>
+[Dethroning the Pirate King (10)](https://retroachievements.org/achievement/246436)
+_Defeat Ramon and foil Rish's plans with the help of some familiar backup, completing chapter 2._
+</pre></big>
+
+### Step 3 : Chapter 3
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273600.png">
+
+<big><pre>
+[Steam Out the Ears (3)](https://retroachievements.org/achievement/246989)
+_Before leaving Polka, have the party explain to Rico about steam._
+</pre></big>
+
+**Before leaving Polka**
+
+House far north after checking the passport 
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273601.png">
+
+<big><pre>
+[The Attack of the Demon (2)](https://retroachievements.org/achievement/246990)
+_Purchase Doll Knight 11 in Polka._
+</pre></big>
+
+**Before leaving Edel**
+
+Purchase at the tools shop
+
+Story-related achievement in toggle: 3
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273602.png">
+
+<big><pre>
+[A Cruel Trick (5)](https://retroachievements.org/achievement/246991)
+_Save the real Jack Slade from rogues._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273733.png">
+
+<big><pre>
+[Taking Out the Trash (5)](https://retroachievements.org/achievement/247102)
+_Beat up all the rogues in Edel and make them run away like the cowards they are._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273734.png">
+
+<big><pre>
+[Too Old For Toy Soldiers (5)](https://retroachievements.org/achievement/247103)
+_Beat up the Wood Soldier the rogues set loose in Edel._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273735.png">
+
+<big><pre>
+[A Thought on the Roof (3)](https://retroachievements.org/achievement/247104)
+_Obtain Fred Book 6 from Marine in Edel after beating up the rogues._
+</pre></big>
+
+**Before leaving Edel to Polka**
+
+Talk to Marine in the north eastern house
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/274111.png">
+
+<big><pre>
+[Hidden Loot (5)](https://retroachievements.org/achievement/247348)
+_Obtain all treasure on Tical Road and Wyolina Road. _
+</pre></big>
+
+**Before arriving at Kavaro**
+
+5 treasures to find : 
+- Secret path just before Edel, 3 chests (3/5)
+- After the lake, 1 chests, check twice (5/5)
+
 
 # Collectible
 ## Book : Doll Knight
@@ -631,172 +938,12 @@ _[New Game+] Obtain the Orb of Ocean 103 in a chest in the Old Quarry._
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/267154.png">
-
-<big><pre>
-[The Worry of the Princess (3)](https://retroachievements.org/achievement/240561)
-_Help a fellow guest out and trade 30 gent for Doll Knight 6._
-</pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/268300.png">
-
-<big><pre>
-[Not So Peaceful Days (3)](https://retroachievements.org/achievement/241815)
-_Find Doll Knight 7 in a chest on a secret path._
-</pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/268301.png">
-
-<big><pre>
-[The Brave but Foolish Viscount (5)](https://retroachievements.org/achievement/241816)
-_Save Viscount Egool from the monsters._
-</pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/268359.png">
-
-<big><pre>
-[As Safe as a Cave Can Be (5)](https://retroachievements.org/achievement/241852)
-_After rescuing Uto, defeat the monster that is threatening travelers in the Cave Path._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/268360.png">
-
-<big><pre>
-[A Weird Place to Hide a Key (3)](https://retroachievements.org/achievement/241853)
-_Find a Spare Key hiding in a weird place in Dogarna._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/268361.png">
-
-<big><pre>
-[Treasures of the Paths (10)](https://retroachievements.org/achievement/241854)
-_Obtain all treasure in Borazone Road, the Levanpasso and the Cave Path including any non-NG+ Orbs of Ocean.   Must use Rock Crash and find the Spare Key to get all of them._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/268658.png">
-
-<big><pre>
-[Chased by a Catapult (3)](https://retroachievements.org/achievement/242126)
-_Obtain Fred Book 5 from Matia in Envorin._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/269396.png">
-
-<big><pre>
-[A Promotion with Ulterior Motives (5)](https://retroachievements.org/achievement/242700)
-_After giving bread to all possible residents of Envorin, put on a show to promote Edger's Bakery._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/271081.png">
-
-<big><pre>
-[Rock Crashing for Hidden Loot (10)](https://retroachievements.org/achievement/244180)
-_Use Rock Crash to open up a hidden cave and then obtain all the treasure within it and on Ezna Road from the cave.  This includes two Orb of Oceans._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/271145.png">
-
-<big><pre>
-[What Shivers the Dark (3)](https://retroachievements.org/achievement/244258)
-_Purchase Doll Knight 8 in Mooth._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/271259.png">
-
-<big><pre>
-[The Importance of Technique (5)](https://retroachievements.org/achievement/244441)
-_Get the Resonance Stone Technique._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/272233.png">
-
-<big><pre>
-[Down With Ye Scurvy Pirates! (5)](https://retroachievements.org/achievement/245496)
-_Teach the vulgar sailors running the ferry at Mooth a lesson._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/271145.png">
-
-<big><pre>
-[An Afternoon in the Small Palace (3)](https://retroachievements.org/achievement/246122)
-_Purchase Doll Knight 9 on Ryutom Island._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/272934.png">
-
-<big><pre>
-[Broken Ties (5)](https://retroachievements.org/achievement/246123)
-_Obtain the Resonance Stone Bind._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273164.png">
-
-<big><pre>
-[Bet They'll Go Down Fast (5)](https://retroachievements.org/achievement/246375)
-_Give the vulgar sailors a much needed second beating._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273165.png">
-
-<big><pre>
-[A Small Pain (3)](https://retroachievements.org/achievement/246376)
-_Obtain Doll Knight 10 from Argus on Ryutom Island._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273166.png">
-
-<big><pre>
-[Three Times the Beating (5)](https://retroachievements.org/achievement/246377)
-_Defeat the pirates...again._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273167.png">
-
-<big><pre>
-[Dethroning the Pirate King (10)](https://retroachievements.org/achievement/246436)
-_Defeat Ramon and foil Rish's plans with the help of some familiar backup, completing chapter 2._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273600.png">
-
-<big><pre>
-[Steam Out the Ears (3)](https://retroachievements.org/achievement/246989)
-_Before leaving Polka, have the party explain to Rico about steam._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273601.png">
-
-<big><pre>
-[The Attack of the Demon (2)](https://retroachievements.org/achievement/246990)
-_Purchase Doll Knight 11 in Polka._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273602.png">
-
-<big><pre>
-[A Cruel Trick (5)](https://retroachievements.org/achievement/246991)
-_Save the real Jack Slade from rogues._
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273604.png">
@@ -807,44 +954,8 @@ _[New Game+] Find the Orbs of Ocean 76, 77, 78, 79 and  82 in Envorin and Ryutom
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273605.png">
-
-<big><pre>
-[Treasures of the Island (5)](https://retroachievements.org/achievement/247058)
-_Find all the treasure scattered around on Ryutom Island._
-</pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273733.png">
-
-<big><pre>
-[Taking Out the Trash (5)](https://retroachievements.org/achievement/247102)
-_Beat up all the rogues in Edel and make them run away like the cowards they are._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273734.png">
-
-<big><pre>
-[Too Old For Toy Soldiers (5)](https://retroachievements.org/achievement/247103)
-_Beat up the Wood Soldier the rogues set loose in Edel._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273735.png">
-
-<big><pre>
-[A Thought on the Roof (3)](https://retroachievements.org/achievement/247104)
-_Obtain Fred Book 6 from Marine in Edel after beating up the rogues._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/274111.png">
-
-<big><pre>
-[Hidden Loot (5)](https://retroachievements.org/achievement/247348)
-_Obtain all treasure on Tical Road and Wyolina Road. _
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/274114.png">
