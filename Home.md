@@ -767,6 +767,36 @@ _Obtain Fred Book 6 from Marine in Edel after beating up the rogues._
 
 Talk to Marine in the north eastern house
 
+Story-related achievement in toggle: 1
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/274118.png">
+
+<big><pre>
+[Is She a Spirit or Human? (5)](https://retroachievements.org/achievement/247350)
+_See the mysterious girl who healed Jig and go to where she is to find something else there._
+</pre></big>    
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/274114.png">
+
+<big><pre>
+[The Blazing Devil (3)](https://retroachievements.org/achievement/247349)
+_Play a lullaby and get Doll Knight 12 as a reward._
+</pre></big>
+
+**Before arriving at Kavaro**
+
+At the inn in the lake, play a lullaby to a customer 
+
+Story-related achievement in toggle: 1
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/274313.png">
+
+<big><pre>
+[Levers and Gates Lead to the Right Target (5)](https://retroachievements.org/achievement/247487)
+_Obtain the Resonance Stone Target._
+</pre></big>
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/274111.png">
 
@@ -780,6 +810,282 @@ _Obtain all treasure on Tical Road and Wyolina Road. _
 5 treasures to find : 
 - Secret path just before Edel, 3 chests (3/5)
 - After the lake, 1 chests, check twice (5/5)
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/274314.png">
+
+<big><pre>
+[The End? (3)](https://retroachievements.org/achievement/247488)
+_Obtain Fred Book 7 from the Data Manager in Kavaro_
+</pre></big>
+
+**Before leaving the mayor building after meeting with him the first time**
+
+Talk to the data manager in the mayor building
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/274516.png">
+
+<big><pre>
+[The Farewell (3)](https://retroachievements.org/achievement/247917)
+_Receive Doll Knight 13 from Grandma Koon in Kavaro._
+</pre></big>
+
+**Before leaving at Kavaro**
+
+Left side of the mayor building
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/274854.png">
+
+<big><pre>
+[Saw all the Sights to See (10)](https://retroachievements.org/achievement/248333)
+_From speaking with the mayor up until the party comes together, thoroughly explore Kavaro, talk to many people, and find all the Orbs of Ocean._
+</pre></big>
+
+**Before rejoining with Mcbain**
+
+17 actions to perform
+- Before exiting the mayor building, 1 person to talk
+- Chest in the north side of mayor building
+- Go near the baker shop
+- Go inside the baker shop
+- Talk to the person near the north side of the town entrance
+- Go to numeros embassy
+- Before going to the theater go to the inn to see a scene with Mcbain
+- Talk to the waitress after previous scene
+- Talk to the person in the second floor of the inn
+- Chest in the second floor of the inn
+- Go to the theater 
+- Chest at the left of the stage 
+- Talk Theodora at the right of the stage 
+- Chest, 1st floor, left side
+- Scene at the roof top
+- Chest, roof top, left side 
+- Go out theater 
+ 
+
+Story-related achievement in toggle: 1
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/275055.png">
+
+<big><pre>
+[Why Didn't We Think of That? (5)](https://retroachievements.org/achievement/248552)
+_Receive an Iron Poker to deal with the lightning in the swamp._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/275056.png">
+
+<big><pre>
+[Memories of the Past (5)](https://retroachievements.org/achievement/248553)
+_While Altos is in the party, speak with Enora and Nor to learn about the past._
+</pre></big>
+
+**Before going to the swamp with Altos**
+
+- Énora is at the inn
+- Nor is at the theater
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/275057.png">
+
+<big><pre>
+[Soaked Treasure Hunter (10)](https://retroachievements.org/achievement/248554)
+_Obtain all treasure and Orbs of Ocean found in the Swamp._
+</pre></big>
+
+**Before entering Kamaros after defeating Nue**
+
+9 treasures to find : 
+- 1st screen, right side, 2 chests (check twice and behind) (4/9)
+- 3rd screen, left side, 1 chest (5/9)
+- 3rd screen, right side, 1 chest (6/9)
+- Camp screen, north west, 1 chest (7/9)
+- South exit after the camp, 1 chest (8/9)
+- Thunder zone, 1 chest (9/9)
+
+Story-related achievement in toggle: 2
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/275058.png">
+
+<big><pre>
+[All That trouble for a Little Stone (5)](https://retroachievements.org/achievement/248555)
+_Defeat Nue and obtain the Resonance Stone of Light._
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/275424.png">
+
+<big><pre>
+[A Daring Escape (10)](https://retroachievements.org/achievement/248893)
+_With the help of many, successfully get Aria out of Kavaro safely._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273601.png">
+
+<big><pre>
+[The Cost of a Lie (2)](https://retroachievements.org/achievement/250481)
+_Purchase Doll Knight 14 in Marcha._
+</pre></big>
+
+**Before leaving Marcha**
+
+Purchase at the tool shop
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/277518.png">
+
+<big><pre>
+[Warping For Treasure (10)](https://retroachievements.org/achievement/250799)
+_Obtain all the treasure in the Grass Barrier._
+</pre></big>
+
+**Before arriving to Shulf**
+
+10 treasures to find
+- 1st screen, left side, 1 chest (1/10)
+- 1st screen, right side, 1 chest (2/10)
+- Warp zone, 3 top symbol, 2 chests (4/10)
+- Warp zone, 3 left symbol, 2 chests (6/10)
+- Warp zone, right top right symbol, 2 chests (8/10)
+- Warp zone, right left left symbol, 2 chests (10/10)
+
+Story-related achievement in toggle: 3
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/277519.png">
+
+<big><pre>
+[Marching to the Right Tune (5)](https://retroachievements.org/achievement/250800)
+_Obtain the Resonance Stone March.  Don't forget to check the chest a second time!_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/277982.png">
+
+<big><pre>
+[The World Beyond (5)](https://retroachievements.org/achievement/250801)
+_Forte and the others see for the first time a world besides Weltluna._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/277983.png">
+
+<big><pre>
+[Mission Accepted (5)](https://retroachievements.org/achievement/251318)
+_Learn the truth of the Resonance Stones from Chief Oratorio, accept his request to collect all of them and gain the stone of Force._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/277984.png">
+
+<big><pre>
+[An Orb With a View (2)](https://retroachievements.org/achievement/251319)
+_Find Orb of Ocean 26 in Shulf._
+</pre></big>
+
+**Before leaving Shulf**
+
+Chest north of the chef house
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/278122.png">
+
+<big><pre>
+[Quite the Spanky Girl (5)](https://retroachievements.org/achievement/251452)
+_Talk to the residents of Ekyul before heading to Rozet's Workshop and find out some interesting things about Aida._
+</pre></big>
+
+**Before going to Rozet workshop**
+
+9 persons to talk : 
+- Inn , 2 persons 
+- House left tools shop 3 persons
+- North previous house 3 persons
+- North previous house 1 person
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/278266.png">
+
+<big><pre>
+[A Small Resolution (5)](https://retroachievements.org/achievement/251556)
+_Trade some Marbles with the Desert Trader in Ekyul for Doll Knight 15._
+</pre></big>
+
+**Before going to Giraffe**
+
+Have some marbles in your inventory and talk to the trader in the inn
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280081.png">
+
+<big><pre>
+[The Duke's Villa (3)](https://retroachievements.org/achievement/252386)
+_Obtain Doll Knight 16 from Balcus in Giraffe._
+</pre></big>
+
+**Before going to the wind cave**
+
+Go to the house southwesterner 
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280082.png">
+
+<big><pre>
+[Live to See Magnolia (3)](https://retroachievements.org/achievement/252387)
+_Return Bang Bang to Taby and receive Fred Book 8 as a reward._
+</pre></big>
+
+**Before going To rozet workshop after wind cave**
+
+Talk to Taby after finding Bang Bang in the wind cave
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280083.png">
+
+<big><pre>
+[Beating on the Wooden Men (5)](https://retroachievements.org/achievement/252388)
+_Help Shao and Rachel defeat the Wood Soldiers at Rozet's Workshop._
+</pre></big>
+
+Story-related achievement in toggle: 3
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280085.png">
+
+<big><pre>
+[Beating on More Wood (5)](https://retroachievements.org/achievement/252389)
+_Defeat the Wooden Soldiers in the Giraffe Cave._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280086.png">
+
+<big><pre>
+[We Got the Last Laugh (10)](https://retroachievements.org/achievement/252390)
+_Defeat Necross and Ambassador Bureger and gain the Resonance Stone of Wind._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280087.png">
+
+<big><pre>
+[Wind and Orbs (5)](https://retroachievements.org/achievement/252391)
+_Obtain Orbs of Ocean 38, 39 and 84 from the Giraffe Cave and Giraffe Lighthouse._
+</pre></big>
+
+**Before finishing the chapter**
+
+3 orbs to find : 
+- After the golem battle in the cave, go north, 2 orbs
+- After the boss battle at the lighthouse, go north 1 orb
+
+Story-related achievement in toggle: 1
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280088.png">
+
+<big><pre>
+[Crossing into the Desert (10)](https://retroachievements.org/achievement/252392)
+_Cross the Eastern Checkpoint into Ohstern, completing chapter 3._
+</pre></big>
+
+## Step 5 : Chapter 4
+
 
 
 # Collectible
@@ -955,47 +1261,6 @@ _[New Game+] Find the Orbs of Ocean 76, 77, 78, 79 and  82 in Envorin and Ryutom
 
     
 
-    
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/274114.png">
-
-<big><pre>
-[The Blazing Devil (3)](https://retroachievements.org/achievement/247349)
-_Play a lullaby and get Doll Knight 12 as a reward._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/274118.png">
-
-<big><pre>
-[Is She a Spirit or Human? (5)](https://retroachievements.org/achievement/247350)
-_See the mysterious girl who healed Jig and go to where she is to find something else there._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/274313.png">
-
-<big><pre>
-[Levers and Gates Lead to the Right Target (5)](https://retroachievements.org/achievement/247487)
-_Obtain the Resonance Stone Target._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/274314.png">
-
-<big><pre>
-[The End? (3)](https://retroachievements.org/achievement/247488)
-_Obtain Fred Book 7 from the Data Manager in Kavaro_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/274516.png">
-
-<big><pre>
-[The Farewell (3)](https://retroachievements.org/achievement/247917)
-_Receive Doll Knight 13 from Grandma Koon in Kavaro._
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/274848.png">
@@ -1014,12 +1279,6 @@ _[New Game+] Find Orb of Ocean 72 in Kavaro._
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/274854.png">
-
-<big><pre>
-[Saw all the Sights to See (10)](https://retroachievements.org/achievement/248333)
-_From speaking with the mayor up until the party comes together, thoroughly explore Kavaro, talk to many people, and find all the Orbs of Ocean._
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/274891.png">
@@ -1086,36 +1345,6 @@ _[Special Scenario] Collect all 121 Vermilion Orbs.  Note: Vermilion Orb 47 does
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/275055.png">
-
-<big><pre>
-[Why Didn't We Think of That? (5)](https://retroachievements.org/achievement/248552)
-_Receive an Iron Poker to deal with the lightning in the swamp._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/275056.png">
-
-<big><pre>
-[Memories of the Past (5)](https://retroachievements.org/achievement/248553)
-_While Altos is in the party, speak with Enora and Nor to learn about the past._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/275057.png">
-
-<big><pre>
-[Soaked Treasure Hunter (10)](https://retroachievements.org/achievement/248554)
-_Obtain all treasure and Orbs of Ocean found in the Swamp._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/275058.png">
-
-<big><pre>
-[All That trouble for a Little Stone (5)](https://retroachievements.org/achievement/248555)
-_Defeat Nue and obtain the Resonance Stone of Light._
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/275423.png">
@@ -1126,12 +1355,6 @@ _Complete the history.  Vermilion and Moonlight Data need to be loaded to get 10
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/275424.png">
-
-<big><pre>
-[A Daring Escape (10)](https://retroachievements.org/achievement/248893)
-_With the help of many, successfully get Aria out of Kavaro safely._
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/275964.png">
@@ -1158,12 +1381,6 @@ _[Special Scenario] Complete the 'God of Darkness' scenario for the first time._
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273601.png">
-
-<big><pre>
-[The Cost of a Lie (2)](https://retroachievements.org/achievement/250481)
-_Purchase Doll Knight 14 in Marcha._
-</pre></big>
 
     
 
@@ -1176,116 +1393,6 @@ _Give a performance to Dorso in Cranka before leaving on the ferry and gain the 
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/277518.png">
-
-<big><pre>
-[Warping For Treasure (10)](https://retroachievements.org/achievement/250799)
-_Obtain all the treasure in the Grass Barrier._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/277519.png">
-
-<big><pre>
-[Marching to the Right Tune (5)](https://retroachievements.org/achievement/250800)
-_Obtain the Resonance Stone March.  Don't forget to check the chest a second time!_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/277982.png">
-
-<big><pre>
-[The World Beyond (5)](https://retroachievements.org/achievement/250801)
-_Forte and the others see for the first time a world besides Weltluna._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/277983.png">
-
-<big><pre>
-[Mission Accepted (5)](https://retroachievements.org/achievement/251318)
-_Learn the truth of the Resonance Stones from Chief Oratorio, accept his request to collect all of them and gain the stone of Force._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/277984.png">
-
-<big><pre>
-[An Orb With a View (2)](https://retroachievements.org/achievement/251319)
-_Find Orb of Ocean 26 in Shulf._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/278122.png">
-
-<big><pre>
-[Quite the Spanky Girl (5)](https://retroachievements.org/achievement/251452)
-_Talk to the residents of Ekyul before heading to Rozet's Workshop and find out some interesting things about Aida._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/278266.png">
-
-<big><pre>
-[A Small Resolution (5)](https://retroachievements.org/achievement/251556)
-_Trade some Marbles with the Desert Trader in Ekyul for Doll Knight 15._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280081.png">
-
-<big><pre>
-[The Duke's Villa (3)](https://retroachievements.org/achievement/252386)
-_Obtain Doll Knight 16 from Balcus in Giraffe._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280082.png">
-
-<big><pre>
-[Live to See Magnolia (3)](https://retroachievements.org/achievement/252387)
-_Return Bang Bang to Taby and receive Fred Book 8 as a reward._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280083.png">
-
-<big><pre>
-[Beating on the Wooden Men (5)](https://retroachievements.org/achievement/252388)
-_Help Shao and Rachel defeat the Wood Soldiers at Rozet's Workshop._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280085.png">
-
-<big><pre>
-[Beating on More Wood (5)](https://retroachievements.org/achievement/252389)
-_Defeat the Wooden Soldiers in the Giraffe Cave._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280086.png">
-
-<big><pre>
-[We Got the Last Laugh (10)](https://retroachievements.org/achievement/252390)
-_Defeat Necross and Ambassador Bureger and gain the Resonance Stone of Wind._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280087.png">
-
-<big><pre>
-[Wind and Orbs (5)](https://retroachievements.org/achievement/252391)
-_Obtain Orbs of Ocean 38, 39 and 84 from the Giraffe Cave and Giraffe Lighthouse._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280088.png">
-
-<big><pre>
-[Crossing into the Desert (10)](https://retroachievements.org/achievement/252392)
-_Cross the Eastern Checkpoint into Ohstern, completing chapter 3._
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280602.png">
