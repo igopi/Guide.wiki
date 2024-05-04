@@ -480,7 +480,7 @@ There is a total of 15 treasures to find :
 - Shmarkasta, 2nd screen : 1 chest (3/15)
 - Mineshaft,lower level : 3 chests (6/15)
 - Mineshaft, upper level : 4 chests (10/15)
-- Old quarry : 4 chests (14/15)
+- Old quarry : 4 chests, secret passage before chest with orb 1 chest (15/15)
 
 
 Story-related achievement in toggle: 1
@@ -1086,7 +1086,100 @@ _Cross the Eastern Checkpoint into Ohstern, completing chapter 3._
 
 ## Step 5 : Chapter 4
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280602.png">
 
+<big><pre>
+[Wishes for a Happy Marriage (3)](https://retroachievements.org/achievement/253092)
+_Give a performance to celebrate the marriage of the newlywed couple on Grim Bridge._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280603.png">
+
+<big><pre>
+[Making a Wish Come True (3)](https://retroachievements.org/achievement/253093)
+_Play for a tour group and receive 100 gents as a tip._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280604.png">
+
+<big><pre>
+[The Boy Became a Man (3)](https://retroachievements.org/achievement/253094)
+_Purchase Doll Knight 17 at the Western Checkpoint._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280605.png">
+
+<big><pre>
+[The Battle between Red and Blue (3)](https://retroachievements.org/achievement/253095)
+_After Fred joins the party, get Doll Knight 18 from the Jeweler in the Oasis._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280966.png">
+
+<big><pre>
+[The Sins of the Past (5)](https://retroachievements.org/achievement/253335)
+_After finding the Resonance Stone of Fire, find the true reason the Underground Ruins were created._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280968.png">
+
+<big><pre>
+[Remembering Past Meetings (5)](https://retroachievements.org/achievement/253339)
+_Find the Resonance Stone Darkness._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280969.png">
+
+<big><pre>
+[Solving the Mystery of the Harp (3)](https://retroachievements.org/achievement/253340)
+_Obtained Fred Book 9 from Fin in Ened._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280604.png">
+
+<big><pre>
+[The Burning Roars (3)](https://retroachievements.org/achievement/253338)
+_Purchase Doll Knight 19 in Ened._
+</pre></big>
+
+    
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281021.png">
+
+<big><pre>
+[Treasure Spanning Oceans and Sands (10)](https://retroachievements.org/achievement/253505)
+_Obtain all treasure in Grim Bridge, Lake Cave, Yellow Sand Way, Selbart and the Lava Cave, including Orbs of Ocean._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281022.png">
+
+<big><pre>
+[The Test of the Spirits (10)](https://retroachievements.org/achievement/253506)
+_After passing all the tests of the spirits, gain the Resonance Stone of Spirit._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281254.png">
+
+<big><pre>
+[Time to Chop Some Firewood (5)](https://retroachievements.org/achievement/253652)
+_Defeat the Wood Soldiers in front of the ruined chapel in Selbart._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281261.png">
+
+<big><pre>
+[Time to Set Sail (10)](https://retroachievements.org/achievement/253654)
+_After fighting off many wooden soldiers, board the Planetos II and depart for the Numeros Empire and the conclusion of chapter 4._
+</pre></big>
 
 # Collectible
 ## Book : Doll Knight
@@ -1395,44 +1488,6 @@ _Give a performance to Dorso in Cranka before leaving on the ferry and gain the 
     
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280602.png">
-
-<big><pre>
-[Wishes for a Happy Marriage (3)](https://retroachievements.org/achievement/253092)
-_Give a performance to celebrate the marriage of the newlywed couple on Grim Bridge._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280603.png">
-
-<big><pre>
-[Making a Wish Come True (3)](https://retroachievements.org/achievement/253093)
-_Play for a tour group and receive 100 gents as a tip._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280604.png">
-
-<big><pre>
-[The Boy Became a Man (3)](https://retroachievements.org/achievement/253094)
-_Purchase Doll Knight 17 at the Western Checkpoint._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280605.png">
-
-<big><pre>
-[The Battle between Red and Blue (3)](https://retroachievements.org/achievement/253095)
-_After Fred joins the party, get Doll Knight 18 from the Jeweler in the Oasis._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280966.png">
-
-<big><pre>
-[The Sins of the Past (5)](https://retroachievements.org/achievement/253335)
-_After finding the Resonance Stone of Fire, find the true reason the Underground Ruins were created._
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280970.png">
@@ -1443,60 +1498,6 @@ _[New Game+] Find Orb of Ocean 30 in a chest between the Oasis and Ened._
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280604.png">
-
-<big><pre>
-[The Burning Roars (3)](https://retroachievements.org/achievement/253338)
-_Purchase Doll Knight 19 in Ened._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280968.png">
-
-<big><pre>
-[Remembering Past Meetings (5)](https://retroachievements.org/achievement/253339)
-_Find the Resonance Stone Darkness._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280969.png">
-
-<big><pre>
-[Solving the Mystery of the Harp (3)](https://retroachievements.org/achievement/253340)
-_Obtained Fred Book 9 from Fin in Ened._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281021.png">
-
-<big><pre>
-[Treasure Spanning Oceans and Sands (10)](https://retroachievements.org/achievement/253505)
-_Obtain all treasure in Grim Bridge, Lake Cave, Yellow Sand Way, Selbart and the Lava Cave, including Orbs of Ocean._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281022.png">
-
-<big><pre>
-[The Test of the Spirits (10)](https://retroachievements.org/achievement/253506)
-_After passing all the tests of the spirits, gain the Resonance Stone of Spirit._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281254.png">
-
-<big><pre>
-[Time to Chop Some Firewood (5)](https://retroachievements.org/achievement/253652)
-_Defeat the Wood Soldiers in front of the ruined chapel in Selbart._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281261.png">
-
-<big><pre>
-[Time to Set Sail (10)](https://retroachievements.org/achievement/253654)
-_After fighting off many wooden soldiers, board the Planetos II and depart for the Numeros Empire and the conclusion of chapter 4._
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281427.png">
