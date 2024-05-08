@@ -706,7 +706,7 @@ _Defeat the pirates...again._
 _Defeat Ramon and foil Rish's plans with the help of some familiar backup, completing chapter 2._
 </pre></big>
 
-### Step 3 : Chapter 3
+### Step 4 : Chapter 3
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/273600.png">
 
@@ -1084,7 +1084,7 @@ Story-related achievement in toggle: 1
 _Cross the Eastern Checkpoint into Ohstern, completing chapter 3._
 </pre></big>
 
-## Step 5 : Chapter 4
+### Step 5 : Chapter 4
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/280602.png">
 
@@ -1179,6 +1179,117 @@ _Defeat the Wood Soldiers in front of the ruined chapel in Selbart._
 <big><pre>
 [Time to Set Sail (10)](https://retroachievements.org/achievement/253654)
 _After fighting off many wooden soldiers, board the Planetos II and depart for the Numeros Empire and the conclusion of chapter 4._
+</pre></big>
+
+### Step 6 : Chapter 5
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281427.png">
+
+<big><pre>
+[The Outcome of the Death Match (3)](https://retroachievements.org/achievement/253843)
+_Received Doll Knight 20 from Kiska in Gezalg_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281490.png">
+
+<big><pre>
+[Stick and Stones Will Break Their Bones (5)](https://retroachievements.org/achievement/253855)
+_Successfully escape from Gezalg._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281564.png">
+
+<big><pre>
+[The Design of Puppeteers (3)](https://retroachievements.org/achievement/253924)
+_Purchase Doll Knight 21 in Cleda._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281712.png">
+
+<big><pre>
+[Dangerous Reflections (5)](https://retroachievements.org/achievement/254184)
+_After defeating the party's mirror selves, obtain the Resonance Stone of Mirror_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281713.png">
+
+<big><pre>
+[Taking Out the Wood Army Whittle By Whittle (10)](https://retroachievements.org/achievement/254185)
+_Defeat all the wood soldiers threatening Gezalg._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281714.png">
+
+<big><pre>
+[Manufactured Treasures (10)](https://retroachievements.org/achievement/254186)
+_Obtain all treasure and Orbs of Ocean in Gezalg and Cleda._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281715.png">
+
+<big><pre>
+[Going Against the Grain (10)](https://retroachievements.org/achievement/254187)
+_Defeat the Resonant Soldier and obtain the Resonance Stone Confusion._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281716.png">
+
+<big><pre>
+[Quite the Sunburn (10)](https://retroachievements.org/achievement/254188)
+_Defeat Ambassador Bureger._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281771.png">
+
+<big><pre>
+[No Strings Attached (5)](https://retroachievements.org/achievement/254211)
+_Successfully fool the Numeros soldiers by defeating the fake wood soldiers._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282078.png">
+
+<big><pre>
+[Grand Finale - A Brief Peace (3)](https://retroachievements.org/achievement/254259)
+_Purchase Doll Knight 22 in Pucasas._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282079.png">
+
+<big><pre>
+[Reporting For Duty! (10)](https://retroachievements.org/achievement/254260)
+_Accomplish all tasks and gather all possible information while Forte is delivering rations by himself._
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282082.png">
+
+<big><pre>
+[A Sticky Situation (5)](https://retroachievements.org/achievement/254261)
+_Obtain the Resonance Stone Quagmire._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282083.png">
+
+<big><pre>
+[Capital Looter (10)](https://retroachievements.org/achievement/254262)
+_Find all treasure and Orbs of Ocean in Varenke Road, Pucasas and the Mud Cave._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282084.png">
+
+<big><pre>
+[Overwhelming Darkness (10)](https://retroachievements.org/achievement/254263)
+_Deal with the results of the Empire's failed experiment, concluding chapter 5._
 </pre></big>
 
 # Collectible
@@ -1500,20 +1611,6 @@ _[New Game+] Find Orb of Ocean 30 in a chest between the Oasis and Ened._
     
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281427.png">
-
-<big><pre>
-[The Outcome of the Death Match (3)](https://retroachievements.org/achievement/253843)
-_Received Doll Knight 20 from Kiska in Gezalg_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281490.png">
-
-<big><pre>
-[Stick and Stones Will Break Their Bones (5)](https://retroachievements.org/achievement/253855)
-_Successfully escape from Gezalg._
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281563.png">
@@ -1524,100 +1621,8 @@ _[New game+] Found Orbs of Ocean 59 and 60 in Cleda._
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281564.png">
-
-<big><pre>
-[The Design of Puppeteers (3)](https://retroachievements.org/achievement/253924)
-_Purchase Doll Knight 21 in Cleda._
-</pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281712.png">
-
-<big><pre>
-[Dangerous Reflections (5)](https://retroachievements.org/achievement/254184)
-_After defeating the party's mirror selves, obtain the Resonance Stone of Mirror_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281713.png">
-
-<big><pre>
-[Taking Out the Wood Army Whittle By Whittle (10)](https://retroachievements.org/achievement/254185)
-_Defeat all the wood soldiers threatening Gezalg._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281714.png">
-
-<big><pre>
-[Manufactured Treasures (10)](https://retroachievements.org/achievement/254186)
-_Obtain all treasure and Orbs of Ocean in Gezalg and Cleda._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281715.png">
-
-<big><pre>
-[Going Against the Grain (10)](https://retroachievements.org/achievement/254187)
-_Defeat the Resonant Soldier and obtain the Resonance Stone Confusion._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281716.png">
-
-<big><pre>
-[Quite the Sunburn (10)](https://retroachievements.org/achievement/254188)
-_Defeat Ambassador Bureger._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/281771.png">
-
-<big><pre>
-[No Strings Attached (5)](https://retroachievements.org/achievement/254211)
-_Successfully fool the Numeros soldiers by defeating the fake wood soldiers._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282078.png">
-
-<big><pre>
-[Grand Finale - A Brief Peace (3)](https://retroachievements.org/achievement/254259)
-_Purchase Doll Knight 22 in Pucasas._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282079.png">
-
-<big><pre>
-[Reporting For Duty! (10)](https://retroachievements.org/achievement/254260)
-_Accomplish all tasks and gather all possible information while Forte is delivering rations by himself._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282082.png">
-
-<big><pre>
-[A Sticky Situation (5)](https://retroachievements.org/achievement/254261)
-_Obtain the Resonance Stone Quagmire._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282083.png">
-
-<big><pre>
-[Capital Looter (10)](https://retroachievements.org/achievement/254262)
-_Find all treasure and Orbs of Ocean in Varenke Road, Pucasas and the Mud Cave._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282084.png">
-
-<big><pre>
-[Overwhelming Darkness (10)](https://retroachievements.org/achievement/254263)
-_Deal with the results of the Empire's failed experiment, concluding chapter 5._
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/282267.png">
