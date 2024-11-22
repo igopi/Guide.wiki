@@ -165,6 +165,11 @@ _Witness every offensive art of the earth type in one session_
 _Witness every offensive art of the water type in one session_
 </pre></big>
 
+Equip HP3 : 
+- Aqua Bleed
+- Blue Impact
+- Diamond Dust
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191821.png">
 
@@ -440,6 +445,7 @@ _Defeat at least three enemies at the same time using Estelle's Comet Craft_
 _Defeat at least five enemies at the same time using Estelle's Hurricane Craft_
 </pre></big>
 
+In sapphirl tower, attack Helmet crab and wait for it to spam multi Pom monster
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194959.png">
 
@@ -447,6 +453,8 @@ _Defeat at least five enemies at the same time using Estelle's Hurricane Craft_
 [Flickering Fang (5)](https://retroachievements.org/achievement/174941)
 _Defeat at least three enemies at the same time using Joshua's Flicker Craft_
 </pre></big>
+
+In sapphirl tower, attack Helmet crab and wait for it to spam multi Pom monster
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194960.png">
@@ -479,6 +487,8 @@ _Defeat at least three enemies at the same time using Olivier's Quick Draw Craft
 [A Lesson in Falconry (5)](https://retroachievements.org/achievement/174945)
 _Have Kloe send Sieg (Impose Craft) to defeat at least 5 enemies in one battle_
 </pre></big>
+
+In sapphirl tower, attack Helmet crab and wait for it to spam multi Pom monster
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194964.png">
