@@ -295,12 +295,6 @@ _Obtain all 11 Carnelia books in a single playthrough [Purchases do NOT count]_
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193491.png">
-
-<big><pre>
-[The Imperial Chronicle (5)](https://retroachievements.org/achievement/173111)
-_Obtain Carnelia Chapter 1 from Rhett_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193492.png">
@@ -397,12 +391,6 @@ _Dorothy decided to blind an enemy with her camera flash_
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194925.png">
-
-<big><pre>
-[True Brights (Prologue) (10)](https://retroachievements.org/achievement/174908)
-_Complete the Prologue with zero losses and without running from any battles_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194926.png">
@@ -527,7 +515,13 @@ _Defeat at least five enemies at the same time using Tita's Smoke Cannon Craft_
 _Discover a hidden message outside the Bright Family House_
 </pre></big>
 
-    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193491.png">
+
+<big><pre>
+[The Imperial Chronicle (5)](https://retroachievements.org/achievement/173111)
+_Obtain Carnelia Chapter 1 from Rhett_
+</pre></big>
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191609.png">
 
 <big><pre>
@@ -636,6 +630,22 @@ _Defeat Josette in Mistwald without her casting any arts and without anyone in y
 <big><pre>
 [Treasures from Home (10)](https://retroachievements.org/achievement/170882)
 _Loot all chests in the Rolent region (Sewers, Malga Trail, Esmelas Tower, Milch Main Road, Mistwald)_
+</pre></big>
+
+- sewer : 2 chests
+- Malga trail : 3 chests
+- Milch road : 4 chests
+- Mistwald forest : 2 chests
+- Esmeldas Tower : 5 chests
+
+
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194925.png">
+
+<big><pre>
+[True Brights (Prologue) (10)](https://retroachievements.org/achievement/174908)
+_Complete the Prologue with zero losses and without running from any battles_
 </pre></big>
 
 [**Step 2: Dummy Step**](#step-1-dummy-step--total-points-999)    
@@ -903,6 +913,8 @@ _Get rid of all the spiders in the Old School Building _
 _Loot all chests in the Ruan region (Krone Trail, Manoria Byroad, Gull Seaside Way, Aurian Causeway, Sapphirl Tower, Old Schoolhouse)_
 </pre></big>
 
+25
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191902.png">
 
@@ -1041,6 +1053,8 @@ _Dismantle all five smoke canisters before entering the workshop_
 [Striking Gold (10)](https://retroachievements.org/achievement/172750)
 _Loot all chests in Zeiss (Kaldia Tunnel, Tratt Plains Rd, Soldat Army Road, Carnelia Tower, Kaldia Limestone Cave, Ritter Roadway)_
 </pre></big>
+
+43
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193193.png">
