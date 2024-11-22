@@ -68,7 +68,455 @@ _Finish helping at the academy's festival_
 _Complete Chapter 2_
 </pre></big>
 
-# 4) Chapter Missable
+# 4) Global Missable
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191809.png">
+
+<big><pre>
+[Taketh Thy Sepith (5)](https://retroachievements.org/achievement/170883)
+_Have at least 1000 of each Sepith type at one time_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191810.png">
+
+<big><pre>
+[And Keepeth Thy Sepith (10)](https://retroachievements.org/achievement/170884)
+_Have at least 3000 of each Sepith type at one time_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191811.png">
+
+<big><pre>
+[Monster Slayer (5)](https://retroachievements.org/achievement/170885)
+_Win a total of 100 battles_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191812.png">
+
+<big><pre>
+[Monster Annihilator (10)](https://retroachievements.org/achievement/170886)
+_Win a total of 300 battles_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191813.png">
+
+<big><pre>
+[Monster Genocider (10)](https://retroachievements.org/achievement/170887)
+_Win a total of 500 battles_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191814.png">
+
+<big><pre>
+[Now We Eat What We Kill (5)](https://retroachievements.org/achievement/170888)
+_Learn 5 recipes_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191815.png">
+
+<big><pre>
+[Deep Fried Monster Ingredients (10)](https://retroachievements.org/achievement/170889)
+_Learn 15 recipes_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191816.png">
+
+<big><pre>
+[Maker of Lunches (10)](https://retroachievements.org/achievement/170890)
+_Learn 30 recipes_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191817.png">
+
+<big><pre>
+[Trails to the Frying Pan (10)](https://retroachievements.org/achievement/170891)
+_Learn 45 recipes_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191818.png">
+
+<big><pre>
+[Mobile Bed and Breakfast (25)](https://retroachievements.org/achievement/170892)
+_Learn all 58 recipes_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191819.png">
+
+<big><pre>
+[Hammer of Argres (10)](https://retroachievements.org/achievement/170893)
+_Witness every offensive art of the earth type in one session_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191820.png">
+
+<big><pre>
+[Breeze of Ambria (10)](https://retroachievements.org/achievement/170894)
+_Witness every offensive art of the water type in one session_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191821.png">
+
+<big><pre>
+[Flames of Roselia (10)](https://retroachievements.org/achievement/170895)
+_Witness every offensive art of the fire type in one session_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191822.png">
+
+<big><pre>
+[Winds of Nord (10)](https://retroachievements.org/achievement/170896)
+_Witness every offensive art of the wind type in one session_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191823.png">
+
+<big><pre>
+[Dirge of Gehenna (10)](https://retroachievements.org/achievement/170897)
+_Witness every offensive art of the time type in one session_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191824.png">
+
+<big><pre>
+[We're Good to Go! (5)](https://retroachievements.org/achievement/170898)
+_Open all orbment slots for Estelle_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191825.png">
+
+<big><pre>
+[That's That Then (5)](https://retroachievements.org/achievement/170899)
+_Open all orbment slots for Joshua_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191826.png">
+
+<big><pre>
+[Savor the Victories (10)](https://retroachievements.org/achievement/170900)
+_Open all orbment slots for Scherazard, Olivier, Agate, Kloe, and Tita._
+</pre></big>
+    
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191903.png">
+
+<big><pre>
+[Acarologist (5)](https://retroachievements.org/achievement/170977)
+_Fill in all info for 25 different enemies in the Monsterpedia_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191904.png">
+
+<big><pre>
+[Carcinologist (5)](https://retroachievements.org/achievement/170978)
+_Fill in all info for 50 different enemies in the Monsterpedia_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191905.png">
+
+<big><pre>
+[Entomologist (10)](https://retroachievements.org/achievement/170979)
+_Fill in all info for 75 different enemies in the Monsterpedia_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191906.png">
+
+<big><pre>
+[Helminthologist (10)](https://retroachievements.org/achievement/170980)
+_Fill in all info for 100 different enemies in the Monsterpedia_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191907.png">
+
+<big><pre>
+[Ethologist (10)](https://retroachievements.org/achievement/170981)
+_Fill in all info for 125 different enemies in the Monsterpedia_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191908.png">
+
+<big><pre>
+[Zoogeographer (25)](https://retroachievements.org/achievement/170982)
+_Fill in all info for 150 different enemies in the Monsterpedia_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191909.png">
+
+<big><pre>
+[Cryptozoologist (50)](https://retroachievements.org/achievement/170983)
+_Fill in all info for all 185 enemies in the Monsterpedia_
+</pre></big>
+
+    
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/192592.png">
+
+<big><pre>
+[Pom Droppings (10)](https://retroachievements.org/achievement/172182)
+_Obtain a T-Anklet from a Shining Pom_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193260.png">
+
+<big><pre>
+[A True Killer (10)](https://retroachievements.org/achievement/172875)
+_Defeat 8 enemies with one attack_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193331.png">
+
+<big><pre>
+[Avid Reader (25)](https://retroachievements.org/achievement/172953)
+_Obtain all 11 Carnelia books in a single playthrough [Purchases do NOT count]_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193491.png">
+
+<big><pre>
+[The Imperial Chronicle (5)](https://retroachievements.org/achievement/173111)
+_Obtain Carnelia Chapter 1 from Rhett_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193492.png">
+
+<big><pre>
+[The Train Station (5)](https://retroachievements.org/achievement/173112)
+_Obtain Carnelia Chapter 2 from Private Harold_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193493.png">
+
+<big><pre>
+[Representative of the Septian Church (5)](https://retroachievements.org/achievement/173113)
+_Obtain Carnelia Chapter 3 from Marco_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193494.png">
+
+<big><pre>
+[Human Fodder (5)](https://retroachievements.org/achievement/173114)
+_Obtain Carnelia Chapter 4 from Libro_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193495.png">
+
+<big><pre>
+[Emissary of the Sabbath (5)](https://retroachievements.org/achievement/173115)
+_Obtain Carnelia Chapter 5 from Matilda_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193496.png">
+
+<big><pre>
+[Ascertaining the Inner Workings (5)](https://retroachievements.org/achievement/173116)
+_Obtain Carnelia Chapter 6 from Purity_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193497.png">
+
+<big><pre>
+[The Death of a Friend (5)](https://retroachievements.org/achievement/173117)
+_Obtain Carnelia Chapter 7 from Bruno_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193498.png">
+
+<big><pre>
+[In the Bowels of the Imperial City (10)](https://retroachievements.org/achievement/173118)
+_Obtain Carnelia Chapter 8 from Private Orta_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193499.png">
+
+<big><pre>
+[Carnelia (5)](https://retroachievements.org/achievement/173119)
+_Obtain Carnelia Chapter 9 from Private Selbourne_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193500.png">
+
+<big><pre>
+[The Last Stand (10)](https://retroachievements.org/achievement/173120)
+_Obtain Carnelia Chapter 10 from Ralph_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193501.png">
+
+<big><pre>
+[A Legacy Never to be Forgotten (10)](https://retroachievements.org/achievement/173121)
+_Obtain the Carnelia Finale from Anton_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193565.png">
+
+<big><pre>
+[Breaking Stories! (25)](https://retroachievements.org/achievement/173147)
+_Obtain every issue of the Liberl News in a single playthrough_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193568.png">
+
+<big><pre>
+[Simply Maaahvelous! (5)](https://retroachievements.org/achievement/173150)
+_Dorothy decided to blind an enemy with her camera flash_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194925.png">
+
+<big><pre>
+[True Brights (Prologue) (10)](https://retroachievements.org/achievement/174908)
+_Complete the Prologue with zero losses and without running from any battles_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194926.png">
+
+<big><pre>
+[True Brights (Chapter 1) (10)](https://retroachievements.org/achievement/174909)
+_Complete Chapter 1 with zero losses and without running from any battles_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194927.png">
+
+<big><pre>
+[True Brights (Chapter 2) (25)](https://retroachievements.org/achievement/174910)
+_Complete Chapter 2 with zero losses and without running from any battles_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194928.png">
+
+<big><pre>
+[True Brights (Chapter 3) (25)](https://retroachievements.org/achievement/174911)
+_Complete Chapter 3 with zero losses and without running from any battles_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194929.png">
+
+<big><pre>
+[True Brights (Final Chapter) (50)](https://retroachievements.org/achievement/174912)
+_Reach the final scenes with zero losses and without running from any battles_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194957.png">
+
+<big><pre>
+[Meteor Shower (5)](https://retroachievements.org/achievement/174939)
+_Defeat at least three enemies at the same time using Estelle's Comet Craft_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194958.png">
+
+<big><pre>
+[Hurricane Bright (5)](https://retroachievements.org/achievement/174940)
+_Defeat at least five enemies at the same time using Estelle's Hurricane Craft_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194959.png">
+
+<big><pre>
+[Flickering Fang (5)](https://retroachievements.org/achievement/174941)
+_Defeat at least three enemies at the same time using Joshua's Flicker Craft_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194960.png">
+
+<big><pre>
+[Eye of the Black Fang (5)](https://retroachievements.org/achievement/174942)
+_Defeat at least five enemies at the same time using Joshua's Evil Eye Craft_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194961.png">
+
+<big><pre>
+[Out of Control (5)](https://retroachievements.org/achievement/174943)
+_Defeat at least three enemies using Schera's Sylphen Whip Craft_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194962.png">
+
+<big><pre>
+[Olivier the Swift (5)](https://retroachievements.org/achievement/174944)
+_Defeat at least three enemies at the same time using Olivier's Quick Draw Craft_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194963.png">
+
+<big><pre>
+[A Lesson in Falconry (5)](https://retroachievements.org/achievement/174945)
+_Have Kloe send Sieg (Impose Craft) to defeat at least 5 enemies in one battle_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194964.png">
+
+<big><pre>
+[Who by Fire (5)](https://retroachievements.org/achievement/174946)
+_Defeat at least three enemies at the same time using Agate's Flame Smash Craft_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194965.png">
+
+<big><pre>
+[Fist of Flurries (5)](https://retroachievements.org/achievement/174947)
+_Confuse at least two enemies without killing them in one battle with Zane's Smite Craft._
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194966.png">
+
+<big><pre>
+[Smoked by a Kid (5)](https://retroachievements.org/achievement/174948)
+_Defeat at least five enemies at the same time using Tita's Smoke Cannon Craft_
+</pre></big>
+
+# 5) Chapter Missable
 
 [**Step 1: Dummy Step**](#step-1-dummy-step--total-points-999)
 
@@ -488,220 +936,7 @@ _Defeat Fango and Bronco without anyone getting knocked out or using S-Crafts_
 _Complete Chapter 2 with at least 195 BP_
 </pre></big>
 
-
-
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191809.png">
-
-<big><pre>
-[Taketh Thy Sepith (5)](https://retroachievements.org/achievement/170883)
-_Have at least 1000 of each Sepith type at one time_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191810.png">
-
-<big><pre>
-[And Keepeth Thy Sepith (10)](https://retroachievements.org/achievement/170884)
-_Have at least 3000 of each Sepith type at one time_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191811.png">
-
-<big><pre>
-[Monster Slayer (5)](https://retroachievements.org/achievement/170885)
-_Win a total of 100 battles_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191812.png">
-
-<big><pre>
-[Monster Annihilator (10)](https://retroachievements.org/achievement/170886)
-_Win a total of 300 battles_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191813.png">
-
-<big><pre>
-[Monster Genocider (10)](https://retroachievements.org/achievement/170887)
-_Win a total of 500 battles_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191814.png">
-
-<big><pre>
-[Now We Eat What We Kill (5)](https://retroachievements.org/achievement/170888)
-_Learn 5 recipes_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191815.png">
-
-<big><pre>
-[Deep Fried Monster Ingredients (10)](https://retroachievements.org/achievement/170889)
-_Learn 15 recipes_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191816.png">
-
-<big><pre>
-[Maker of Lunches (10)](https://retroachievements.org/achievement/170890)
-_Learn 30 recipes_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191817.png">
-
-<big><pre>
-[Trails to the Frying Pan (10)](https://retroachievements.org/achievement/170891)
-_Learn 45 recipes_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191818.png">
-
-<big><pre>
-[Mobile Bed and Breakfast (25)](https://retroachievements.org/achievement/170892)
-_Learn all 58 recipes_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191819.png">
-
-<big><pre>
-[Hammer of Argres (10)](https://retroachievements.org/achievement/170893)
-_Witness every offensive art of the earth type in one session_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191820.png">
-
-<big><pre>
-[Breeze of Ambria (10)](https://retroachievements.org/achievement/170894)
-_Witness every offensive art of the water type in one session_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191821.png">
-
-<big><pre>
-[Flames of Roselia (10)](https://retroachievements.org/achievement/170895)
-_Witness every offensive art of the fire type in one session_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191822.png">
-
-<big><pre>
-[Winds of Nord (10)](https://retroachievements.org/achievement/170896)
-_Witness every offensive art of the wind type in one session_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191823.png">
-
-<big><pre>
-[Dirge of Gehenna (10)](https://retroachievements.org/achievement/170897)
-_Witness every offensive art of the time type in one session_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191824.png">
-
-<big><pre>
-[We're Good to Go! (5)](https://retroachievements.org/achievement/170898)
-_Open all orbment slots for Estelle_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191825.png">
-
-<big><pre>
-[That's That Then (5)](https://retroachievements.org/achievement/170899)
-_Open all orbment slots for Joshua_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191826.png">
-
-<big><pre>
-[Savor the Victories (10)](https://retroachievements.org/achievement/170900)
-_Open all orbment slots for Scherazard, Olivier, Agate, Kloe, and Tita._
-</pre></big>
-    
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191903.png">
-
-<big><pre>
-[Acarologist (5)](https://retroachievements.org/achievement/170977)
-_Fill in all info for 25 different enemies in the Monsterpedia_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191904.png">
-
-<big><pre>
-[Carcinologist (5)](https://retroachievements.org/achievement/170978)
-_Fill in all info for 50 different enemies in the Monsterpedia_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191905.png">
-
-<big><pre>
-[Entomologist (10)](https://retroachievements.org/achievement/170979)
-_Fill in all info for 75 different enemies in the Monsterpedia_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191906.png">
-
-<big><pre>
-[Helminthologist (10)](https://retroachievements.org/achievement/170980)
-_Fill in all info for 100 different enemies in the Monsterpedia_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191907.png">
-
-<big><pre>
-[Ethologist (10)](https://retroachievements.org/achievement/170981)
-_Fill in all info for 125 different enemies in the Monsterpedia_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191908.png">
-
-<big><pre>
-[Zoogeographer (25)](https://retroachievements.org/achievement/170982)
-_Fill in all info for 150 different enemies in the Monsterpedia_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191909.png">
-
-<big><pre>
-[Cryptozoologist (50)](https://retroachievements.org/achievement/170983)
-_Fill in all info for all 185 enemies in the Monsterpedia_
-</pre></big>
-
-    
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/192592.png">
-
-<big><pre>
-[Pom Droppings (10)](https://retroachievements.org/achievement/172182)
-_Obtain a T-Anklet from a Shining Pom_
-</pre></big>
-
-    
+[**Step 4: Dummy Step**](#step-1-dummy-step--total-points-999)
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/192891.png">
@@ -855,13 +1090,9 @@ _Complete Chapter 3_
 _Complete Chapter 3 with at least 250 BP_
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193260.png">
+[**Step 5: Dummy Step**](#step-1-dummy-step--total-points-999)
 
-<big><pre>
-[A True Killer (10)](https://retroachievements.org/achievement/172875)
-_Defeat 8 enemies with one attack_
-</pre></big>
+    
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193261.png">
@@ -896,12 +1127,6 @@ _Get to the cathedral without being spotted_
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193331.png">
-
-<big><pre>
-[Avid Reader (25)](https://retroachievements.org/achievement/172953)
-_Obtain all 11 Carnelia books in a single playthrough [Purchases do NOT count]_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193333.png">
@@ -911,93 +1136,6 @@ _Obtain all 11 Carnelia books in a single playthrough [Purchases do NOT count]_
 _Loot all chests in Grancel (Erbe Scenic Route, Grancel Sewers, Sealed Area)_
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193491.png">
-
-<big><pre>
-[The Imperial Chronicle (5)](https://retroachievements.org/achievement/173111)
-_Obtain Carnelia Chapter 1 from Rhett_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193492.png">
-
-<big><pre>
-[The Train Station (5)](https://retroachievements.org/achievement/173112)
-_Obtain Carnelia Chapter 2 from Private Harold_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193493.png">
-
-<big><pre>
-[Representative of the Septian Church (5)](https://retroachievements.org/achievement/173113)
-_Obtain Carnelia Chapter 3 from Marco_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193494.png">
-
-<big><pre>
-[Human Fodder (5)](https://retroachievements.org/achievement/173114)
-_Obtain Carnelia Chapter 4 from Libro_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193495.png">
-
-<big><pre>
-[Emissary of the Sabbath (5)](https://retroachievements.org/achievement/173115)
-_Obtain Carnelia Chapter 5 from Matilda_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193496.png">
-
-<big><pre>
-[Ascertaining the Inner Workings (5)](https://retroachievements.org/achievement/173116)
-_Obtain Carnelia Chapter 6 from Purity_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193497.png">
-
-<big><pre>
-[The Death of a Friend (5)](https://retroachievements.org/achievement/173117)
-_Obtain Carnelia Chapter 7 from Bruno_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193498.png">
-
-<big><pre>
-[In the Bowels of the Imperial City (10)](https://retroachievements.org/achievement/173118)
-_Obtain Carnelia Chapter 8 from Private Orta_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193499.png">
-
-<big><pre>
-[Carnelia (5)](https://retroachievements.org/achievement/173119)
-_Obtain Carnelia Chapter 9 from Private Selbourne_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193500.png">
-
-<big><pre>
-[The Last Stand (10)](https://retroachievements.org/achievement/173120)
-_Obtain Carnelia Chapter 10 from Ralph_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193501.png">
-
-<big><pre>
-[A Legacy Never to be Forgotten (10)](https://retroachievements.org/achievement/173121)
-_Obtain the Carnelia Finale from Anton_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193505.png">
@@ -1072,12 +1210,6 @@ _Detain a certain someone for another certain someone [Report to Guild]_
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193565.png">
-
-<big><pre>
-[Breaking Stories! (25)](https://retroachievements.org/achievement/173147)
-_Obtain every issue of the Liberl News in a single playthrough_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193566.png">
@@ -1096,129 +1228,4 @@ _Reach the final scenes with 368 BP_
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193568.png">
 
-<big><pre>
-[Simply Maaahvelous! (5)](https://retroachievements.org/achievement/173150)
-_Dorothy decided to blind an enemy with her camera flash_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194925.png">
-
-<big><pre>
-[True Brights (Prologue) (10)](https://retroachievements.org/achievement/174908)
-_Complete the Prologue with zero losses and without running from any battles_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194926.png">
-
-<big><pre>
-[True Brights (Chapter 1) (10)](https://retroachievements.org/achievement/174909)
-_Complete Chapter 1 with zero losses and without running from any battles_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194927.png">
-
-<big><pre>
-[True Brights (Chapter 2) (25)](https://retroachievements.org/achievement/174910)
-_Complete Chapter 2 with zero losses and without running from any battles_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194928.png">
-
-<big><pre>
-[True Brights (Chapter 3) (25)](https://retroachievements.org/achievement/174911)
-_Complete Chapter 3 with zero losses and without running from any battles_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194929.png">
-
-<big><pre>
-[True Brights (Final Chapter) (50)](https://retroachievements.org/achievement/174912)
-_Reach the final scenes with zero losses and without running from any battles_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194957.png">
-
-<big><pre>
-[Meteor Shower (5)](https://retroachievements.org/achievement/174939)
-_Defeat at least three enemies at the same time using Estelle's Comet Craft_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194958.png">
-
-<big><pre>
-[Hurricane Bright (5)](https://retroachievements.org/achievement/174940)
-_Defeat at least five enemies at the same time using Estelle's Hurricane Craft_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194959.png">
-
-<big><pre>
-[Flickering Fang (5)](https://retroachievements.org/achievement/174941)
-_Defeat at least three enemies at the same time using Joshua's Flicker Craft_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194960.png">
-
-<big><pre>
-[Eye of the Black Fang (5)](https://retroachievements.org/achievement/174942)
-_Defeat at least five enemies at the same time using Joshua's Evil Eye Craft_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194961.png">
-
-<big><pre>
-[Out of Control (5)](https://retroachievements.org/achievement/174943)
-_Defeat at least three enemies using Schera's Sylphen Whip Craft_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194962.png">
-
-<big><pre>
-[Olivier the Swift (5)](https://retroachievements.org/achievement/174944)
-_Defeat at least three enemies at the same time using Olivier's Quick Draw Craft_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194963.png">
-
-<big><pre>
-[A Lesson in Falconry (5)](https://retroachievements.org/achievement/174945)
-_Have Kloe send Sieg (Impose Craft) to defeat at least 5 enemies in one battle_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194964.png">
-
-<big><pre>
-[Who by Fire (5)](https://retroachievements.org/achievement/174946)
-_Defeat at least three enemies at the same time using Agate's Flame Smash Craft_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194965.png">
-
-<big><pre>
-[Fist of Flurries (5)](https://retroachievements.org/achievement/174947)
-_Confuse at least two enemies without killing them in one battle with Zane's Smite Craft._
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194966.png">
-
-<big><pre>
-[Smoked by a Kid (5)](https://retroachievements.org/achievement/174948)
-_Defeat at least five enemies at the same time using Tita's Smoke Cannon Craft_
-</pre></big>
