@@ -514,7 +514,52 @@ _Confuse at least two enemies without killing them in one battle with Zane's Smi
 _Defeat at least five enemies at the same time using Tita's Smoke Cannon Craft_
 </pre></big>
 
-# 5) Chapter Missable
+# 5) Chapter Missable : Boss / No ko / all quest perform / treasures
+
+This part describe some boss challenge ( check which boss at the beginning of the chapter).
+For the true bright xxx achievement, you must not flee any battle or have a character ko (Check your bracer notebook, flexed and losses must be at 0)
+If you do all quests (some has conditions for extra BP, check next part) you will have the top of the class at the end of the chapter.
+Check also the location of the chests.
+
+[**Step 1: Dummy Step**](#step-1-dummy-step--total-points-999)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191807.png">
+
+<big><pre>
+[The Start of a Rivalry (10)](https://retroachievements.org/achievement/170881)
+_Defeat Josette in Mistwald without her casting any arts and without anyone in your party being knocked out_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191808.png">
+
+<big><pre>
+[Treasures from Home (10)](https://retroachievements.org/achievement/170882)
+_Loot all chests in the Rolent region (Sewers, Malga Trail, Esmelas Tower, Milch Main Road, Mistwald)_
+</pre></big>
+
+- sewer : 2 chests
+- Malga trail : 3 chests
+- Milch road : 4 chests
+- Mistwald forest : 2 chests
+- Esmeldas Tower : 5 chests
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191623.png">
+
+<big><pre>
+[Top of the Class (Prologue) (10)](https://retroachievements.org/achievement/170614)
+_Complete the Prologue with at least 50 Bracer Points_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194925.png">
+
+<big><pre>
+[True Brights (Prologue) (10)](https://retroachievements.org/achievement/174908)
+_Complete the Prologue with zero losses and without running from any battles_
+</pre></big>
+
+[**Step 2: Dummy Step**](#step-1-dummy-step--total-points-999)
+
+# 6) Chapter Missable : Quest and book
 
 [**Step 1: Dummy Step**](#step-1-dummy-step--total-points-999)
 
@@ -539,7 +584,10 @@ _Obtain Carnelia Chapter 1 from Rhett_
 _Track down Luke and Pat from Esmelas Tower [Report to Guild]_
 </pre></big>
 
-    
+Choose Run simultaneously with Joshua
+
+> Buy Liberl News - Issue 1 again
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191610.png">
 
 <big><pre>
@@ -563,6 +611,8 @@ _Exterminate the Pine Plant on Milch Road [Report to Guild]_
 _Give some crop munchers a beating they'll never forget [Report to Guild]_
 </pre></big>
 
+Sneak up behind the monster for extra BP
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191613.png">
 
@@ -570,6 +620,8 @@ _Give some crop munchers a beating they'll never forget [Report to Guild]_
 [Soldier Training (5)](https://retroachievements.org/achievement/170605)
 _Whip some soldiers into shape at Verte Checkpoint [Report to Guild]_
 </pre></big>
+
+Win the fight for extra BP
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191614.png">
@@ -603,6 +655,8 @@ _Reunite Ida with her cat [Report to Guild]_
 _Repair a malfunctioning road lamp on Milch Main Road for Freddy [Report to Guild]_
 </pre></big>
 
+Input correct code for extra BP
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191620.png">
 
@@ -619,44 +673,13 @@ _Exterminate the Rhinocider on Elize Highway [Report to Guild]_
 _Escort Nial and Dorothy to Esmelas Tower and back to Rolent [Report to Guild]_
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191623.png">
-
-<big><pre>
-[Top of the Class (Prologue) (10)](https://retroachievements.org/achievement/170614)
-_Complete the Prologue with at least 50 Bracer Points_
-</pre></big>
+> Mayoral theft
+> The Septium in the Safe
+> There were group of 3 or 4
+> From the terrace on the 2nd floor
+> A traveler who visited recently
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191807.png">
-
-<big><pre>
-[The Start of a Rivalry (10)](https://retroachievements.org/achievement/170881)
-_Defeat Josette in Mistwald without her casting any arts and without anyone in your party being knocked out_
-</pre></big>
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191808.png">
-
-<big><pre>
-[Treasures from Home (10)](https://retroachievements.org/achievement/170882)
-_Loot all chests in the Rolent region (Sewers, Malga Trail, Esmelas Tower, Milch Main Road, Mistwald)_
-</pre></big>
-
-- sewer : 2 chests
-- Malga trail : 3 chests
-- Milch road : 4 chests
-- Mistwald forest : 2 chests
-- Esmeldas Tower : 5 chests
-
-
-
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194925.png">
-
-<big><pre>
-[True Brights (Prologue) (10)](https://retroachievements.org/achievement/174908)
-_Complete the Prologue with zero losses and without running from any battles_
-</pre></big>
 
 [**Step 2: Dummy Step**](#step-1-dummy-step--total-points-999)    
 
