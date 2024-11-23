@@ -398,36 +398,6 @@ _Dorothy decided to blind an enemy with her camera flash_
     
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194926.png">
-
-<big><pre>
-[True Brights (Chapter 1) (10)](https://retroachievements.org/achievement/174909)
-_Complete Chapter 1 with zero losses and without running from any battles_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194927.png">
-
-<big><pre>
-[True Brights (Chapter 2) (25)](https://retroachievements.org/achievement/174910)
-_Complete Chapter 2 with zero losses and without running from any battles_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194928.png">
-
-<big><pre>
-[True Brights (Chapter 3) (25)](https://retroachievements.org/achievement/174911)
-_Complete Chapter 3 with zero losses and without running from any battles_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194929.png">
-
-<big><pre>
-[True Brights (Final Chapter) (50)](https://retroachievements.org/achievement/174912)
-_Reach the final scenes with zero losses and without running from any battles_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194957.png">
@@ -558,6 +528,86 @@ _Complete the Prologue with zero losses and without running from any battles_
 </pre></big>
 
 [**Step 2: Dummy Step**](#step-1-dummy-step--total-points-999)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194926.png">
+
+<big><pre>
+[True Brights (Chapter 1) (10)](https://retroachievements.org/achievement/174909)
+_Complete Chapter 1 with zero losses and without running from any battles_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191867.png">
+
+<big><pre>
+[Capuas Kablooey'd (10)](https://retroachievements.org/achievement/170939)
+_Defeat the Capua siblings in the Sky Bandit Stronghold without anyone getting knocked out or using S-Crafts_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191869.png">
+
+<big><pre>
+[Top of the Class (Chapter 1) (10)](https://retroachievements.org/achievement/170941)
+_Complete Chapter 1 with at least 110 Bracer Points_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191870.png">
+
+<big><pre>
+[Treasures of Bose (10)](https://retroachievements.org/achievement/170942)
+_Loot all chests in the Bose region (West Bose Highway, Ravennue Trail, Amberl Tower, Nebel Valley, Sky Bandit Stronghold, Krone Trail)_
+</pre></big>
+
+[**Step 3: Dummy Step**](#step-1-dummy-step--total-points-999)
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191937.png">
+
+<big><pre>
+[Lighthouse Raid (10)](https://retroachievements.org/achievement/171011)
+_Defeat the Black-Clad Soldiers without anyone getting knocked out or using S-Crafts_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/192593.png">
+
+<big><pre>
+[Sweet Babies? (10)](https://retroachievements.org/achievement/172183)
+_Defeat Fango and Bronco without anyone getting knocked out or using S-Crafts_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/192608.png">
+
+<big><pre>
+[Top of the Class (Chapter 2) (10)](https://retroachievements.org/achievement/172185)
+_Complete Chapter 2 with at least 195 BP_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194927.png">
+
+<big><pre>
+[True Brights (Chapter 2) (25)](https://retroachievements.org/achievement/174910)
+_Complete Chapter 2 with zero losses and without running from any battles_
+</pre></big>
+
+[**Step 3: Dummy Step**](#step-1-dummy-step--total-points-999)
+  
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194928.png">
+
+<big><pre>
+[True Brights (Chapter 3) (25)](https://retroachievements.org/achievement/174911)
+_Complete Chapter 3 with zero losses and without running from any battles_
+</pre></big>
+
+[**Step 3: Dummy Step**](#step-1-dummy-step--total-points-999)
+   
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194929.png">
+
+<big><pre>
+[True Brights (Final Chapter) (50)](https://retroachievements.org/achievement/174912)
+_Reach the final scenes with zero losses and without running from any battles_
+</pre></big>
 
 # 6) Chapter Missable : Quest and book
 
@@ -779,28 +829,6 @@ _Catch all five types of fish while passing the time in Valleria Shore_
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191867.png">
-
-<big><pre>
-[Capuas Kablooey'd (10)](https://retroachievements.org/achievement/170939)
-_Defeat the Capua siblings in the Sky Bandit Stronghold without anyone getting knocked out or using S-Crafts_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191869.png">
-
-<big><pre>
-[Top of the Class (Chapter 1) (10)](https://retroachievements.org/achievement/170941)
-_Complete Chapter 1 with at least 110 Bracer Points_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191870.png">
-
-<big><pre>
-[Treasures of Bose (10)](https://retroachievements.org/achievement/170942)
-_Loot all chests in the Bose region (West Bose Highway, Ravennue Trail, Amberl Tower, Nebel Valley, Sky Bandit Stronghold, Krone Trail)_
-</pre></big>
 
 [**Step 3: Dummy Step**](#step-1-dummy-step--total-points-999) 
 
@@ -957,29 +985,6 @@ _Exterminate the Jabba that's been spotted roving the Gull Seaside Way (Again!?)
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191937.png">
-
-<big><pre>
-[Lighthouse Raid (10)](https://retroachievements.org/achievement/171011)
-_Defeat the Black-Clad Soldiers without anyone getting knocked out or using S-Crafts_
-</pre></big>
-
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/192593.png">
-
-<big><pre>
-[Sweet Babies? (10)](https://retroachievements.org/achievement/172183)
-_Defeat Fango and Bronco without anyone getting knocked out or using S-Crafts_
-</pre></big>
-
-    
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/192608.png">
-
-<big><pre>
-[Top of the Class (Chapter 2) (10)](https://retroachievements.org/achievement/172185)
-_Complete Chapter 2 with at least 195 BP_
-</pre></big>
 
 [**Step 4: Dummy Step**](#step-1-dummy-step--total-points-999)
 
