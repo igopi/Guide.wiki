@@ -316,28 +316,6 @@ _Obtain all 11 Carnelia books in a single playthrough [Purchases do NOT count]_
     
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193492.png">
-
-<big><pre>
-[The Train Station (5)](https://retroachievements.org/achievement/173112)
-_Obtain Carnelia Chapter 2 from Private Harold_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193493.png">
-
-<big><pre>
-[Representative of the Septian Church (5)](https://retroachievements.org/achievement/173113)
-_Obtain Carnelia Chapter 3 from Marco_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193494.png">
-
-<big><pre>
-[Human Fodder (5)](https://retroachievements.org/achievement/173114)
-_Obtain Carnelia Chapter 4 from Libro_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193495.png">
@@ -408,11 +386,6 @@ _Obtain every issue of the Liberl News in a single playthrough_
 [Simply Maaahvelous! (5)](https://retroachievements.org/achievement/173150)
 _Dorothy decided to blind an enemy with her camera flash_
 </pre></big>
-
-    
-
-    
-
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194957.png">
 
@@ -681,7 +654,57 @@ _Complete Chapter 3 with zero losses and without running from any battles_
 _Reach the final scenes with zero losses and without running from any battles_
 </pre></big>
 
-# 6) Chapter Missable : Quest and book
+# 6) Chapter Missable : Recipe and book
+
+[**Step 1: Dummy Step**](#step-1-dummy-step--total-points-999)
+
+|Recipe|Where|
+|:--|:--|
+|Maple Cookie|After obtaining the Recipe Book|
+|Carmine Eyes|Abend Bar|
+|French Fries|Abend Bar|
+|Flowery Soda|Abend Bar|
+|Potluck in a Shell|Esmeldas Tower|
+|Drill Meatball|Reward in Find the shiny rock|
+|Wholesome Pasta|Abend Bar|
+|Vegetable Sandwich|Garuna gate|
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193491.png">
+
+<big><pre>
+[The Imperial Chronicle (5)](https://retroachievements.org/achievement/173111)
+_Obtain Carnelia Chapter 1 from Rhett_
+</pre></big>
+
+[**Step 2: Dummy Step**](#step-1-dummy-step--total-points-999)
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193492.png">
+
+<big><pre>
+[The Train Station (5)](https://retroachievements.org/achievement/173112)
+_Obtain Carnelia Chapter 2 from Private Harold_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193493.png">
+
+<big><pre>
+[Representative of the Septian Church (5)](https://retroachievements.org/achievement/173113)
+_Obtain Carnelia Chapter 3 from Marco_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193494.png">
+
+<big><pre>
+[Human Fodder (5)](https://retroachievements.org/achievement/173114)
+_Obtain Carnelia Chapter 4 from Libro_
+</pre></big>
+
+
+# 7) Chapter Missable : Quest and event
 
 [**Step 1: Dummy Step**](#step-1-dummy-step--total-points-999)
 
@@ -692,12 +715,6 @@ _Reach the final scenes with zero losses and without running from any battles_
 _Discover a hidden message outside the Bright Family House_
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193491.png">
-
-<big><pre>
-[The Imperial Chronicle (5)](https://retroachievements.org/achievement/173111)
-_Obtain Carnelia Chapter 1 from Rhett_
-</pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191609.png">
 
