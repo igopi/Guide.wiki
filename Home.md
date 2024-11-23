@@ -68,6 +68,20 @@ _Finish helping at the academy's festival_
 _Complete Chapter 2_
 </pre></big>
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/192893.png">
+
+<big><pre>
+[Black Orbment Moan (5)](https://retroachievements.org/achievement/172450)
+_Deliver supplies to Professor Russell_
+</pre></big>
+   
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193257.png">
+
+<big><pre>
+[The Black Orbment (10)](https://retroachievements.org/achievement/172872)
+_Complete Chapter 3_
+</pre></big>
+
 # 4) Global Missable
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191809.png">
@@ -561,6 +575,29 @@ _Loot all chests in the Bose region (West Bose Highway, Ravennue Trail, Amberl T
 
 [**Step 3: Dummy Step**](#step-1-dummy-step--total-points-999)
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191900.png">
+
+<big><pre>
+[Krone Pass Attacked! (5)](https://retroachievements.org/achievement/170974)
+_Help Agate defend Krone Pass Checkpoint without anyone getting knocked out_
+</pre></big>
+   
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191913.png">
+
+<big><pre>
+[Everybody Hates Raven (5)](https://retroachievements.org/achievement/170987)
+_Defeat the Raven Gang at the Ruan Warehouse District without anyone being knocked out or using S-Crafts_
+</pre></big>
+   
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191935.png">
+
+<big><pre>
+[On the Ruan (10)](https://retroachievements.org/achievement/171008)
+_Loot all chests in the Ruan region (Krone Trail, Manoria Byroad, Gull Seaside Way, Aurian Causeway, Sapphirl Tower, Old Schoolhouse)_
+</pre></big>
+
+25
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191937.png">
 
 <big><pre>
@@ -591,8 +628,43 @@ _Complete Chapter 2 with at least 195 BP_
 _Complete Chapter 2 with zero losses and without running from any battles_
 </pre></big>
 
-[**Step 3: Dummy Step**](#step-1-dummy-step--total-points-999)
-  
+[**Step 4: Dummy Step**](#step-1-dummy-step--total-points-999)
+
+   
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193192.png">
+
+<big><pre>
+[Striking Gold (10)](https://retroachievements.org/achievement/172750)
+_Loot all chests in Zeiss (Kaldia Tunnel, Tratt Plains Rd, Soldat Army Road, Carnelia Tower, Kaldia Limestone Cave, Ritter Roadway)_
+</pre></big>
+
+43
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193193.png">
+
+<big><pre>
+[Carnelia Showdown (10)](https://retroachievements.org/achievement/172751)
+_Take out the black-clad soldiers at Carnelia Tower without anyone getting knocked out or using S-Crafts_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193194.png">
+
+<big><pre>
+[Lord of the Lake Cavern (10)](https://retroachievements.org/achievement/172752)
+_Defeat the King Penguin and his minions without anyone being knocked out or using S-Crafts_
+</pre></big>
+ 
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193258.png">
+
+<big><pre>
+[Top of the Class (Chapter 3) (25)](https://retroachievements.org/achievement/172873)
+_Complete Chapter 3 with at least 250 BP_
+</pre></big>
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194928.png">
 
 <big><pre>
@@ -600,7 +672,7 @@ _Complete Chapter 2 with zero losses and without running from any battles_
 _Complete Chapter 3 with zero losses and without running from any battles_
 </pre></big>
 
-[**Step 3: Dummy Step**](#step-1-dummy-step--total-points-999)
+[**Step 5: Dummy Step**](#step-1-dummy-step--total-points-999)
    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194929.png">
 
@@ -848,12 +920,6 @@ _Return the black notebook to Provost Guardsman at Haken Gate [Report to Guild]_
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191900.png">
-
-<big><pre>
-[Krone Pass Attacked! (5)](https://retroachievements.org/achievement/170974)
-_Help Agate defend Krone Pass Checkpoint without anyone getting knocked out_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191901.png">
@@ -894,13 +960,6 @@ _Exterminate the Helmet Crabs hanging around Sapphirl Tower [Report to Guild]_
 _Get Karl's orbal gun prototype back to him [Report to Guild]_
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191913.png">
-
-<big><pre>
-[Everybody Hates Raven (5)](https://retroachievements.org/achievement/170987)
-_Defeat the Raven Gang at the Ruan Warehouse District without anyone being knocked out or using S-Crafts_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191915.png">
@@ -966,15 +1025,6 @@ _Help Logic find books scattered throughout the campus_
 _Get rid of all the spiders in the Old School Building _
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191935.png">
-
-<big><pre>
-[On the Ruan (10)](https://retroachievements.org/achievement/171008)
-_Loot all chests in the Ruan region (Krone Trail, Manoria Byroad, Gull Seaside Way, Aurian Causeway, Sapphirl Tower, Old Schoolhouse)_
-</pre></big>
-
-25
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191902.png">
@@ -1005,12 +1055,6 @@ _Exterminate the Cronocider mob holding their ground at Tratt Plains [Report to 
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/192893.png">
-
-<big><pre>
-[Black Orbment Moan (5)](https://retroachievements.org/achievement/172450)
-_Deliver supplies to Professor Russell_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/192894.png">
@@ -1084,31 +1128,6 @@ _Repair the hot spring's water pump in Elmo [Report to Guild]_
 _Dismantle all five smoke canisters before entering the workshop_
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193192.png">
-
-<big><pre>
-[Striking Gold (10)](https://retroachievements.org/achievement/172750)
-_Loot all chests in Zeiss (Kaldia Tunnel, Tratt Plains Rd, Soldat Army Road, Carnelia Tower, Kaldia Limestone Cave, Ritter Roadway)_
-</pre></big>
-
-43
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193193.png">
-
-<big><pre>
-[Carnelia Showdown (10)](https://retroachievements.org/achievement/172751)
-_Take out the black-clad soldiers at Carnelia Tower without anyone getting knocked out or using S-Crafts_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193194.png">
-
-<big><pre>
-[Lord of the Lake Cavern (10)](https://retroachievements.org/achievement/172752)
-_Defeat the King Penguin and his minions without anyone being knocked out or using S-Crafts_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193195.png">
@@ -1126,21 +1145,6 @@ _Exterminate the Bloody Saber blocking the path on Ritter Road [Report to Guild]
 _Reach Major Cid without being spotted at Leiston Fortress_
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193257.png">
-
-<big><pre>
-[The Black Orbment (10)](https://retroachievements.org/achievement/172872)
-_Complete Chapter 3_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193258.png">
-
-<big><pre>
-[Top of the Class (Chapter 3) (25)](https://retroachievements.org/achievement/172873)
-_Complete Chapter 3 with at least 250 BP_
-</pre></big>
 
 [**Step 5: Dummy Step**](#step-1-dummy-step--total-points-999)
 
