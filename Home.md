@@ -124,44 +124,6 @@ _Win a total of 500 battles_
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191814.png">
-
-<big><pre>
-[Now We Eat What We Kill (5)](https://retroachievements.org/achievement/170888)
-_Learn 5 recipes_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191815.png">
-
-<big><pre>
-[Deep Fried Monster Ingredients (10)](https://retroachievements.org/achievement/170889)
-_Learn 15 recipes_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191816.png">
-
-<big><pre>
-[Maker of Lunches (10)](https://retroachievements.org/achievement/170890)
-_Learn 30 recipes_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191817.png">
-
-<big><pre>
-[Trails to the Frying Pan (10)](https://retroachievements.org/achievement/170891)
-_Learn 45 recipes_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191818.png">
-
-<big><pre>
-[Mobile Bed and Breakfast (25)](https://retroachievements.org/achievement/170892)
-_Learn all 58 recipes_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191819.png">
@@ -656,6 +618,39 @@ _Reach the final scenes with zero losses and without running from any battles_
 
 # 6) Chapter Missable : Recipe and book
 
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191815.png">
+
+<big><pre>
+[Deep Fried Monster Ingredients (10)](https://retroachievements.org/achievement/170889)
+_Learn 15 recipes_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191816.png">
+
+<big><pre>
+[Maker of Lunches (10)](https://retroachievements.org/achievement/170890)
+_Learn 30 recipes_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191817.png">
+
+<big><pre>
+[Trails to the Frying Pan (10)](https://retroachievements.org/achievement/170891)
+_Learn 45 recipes_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191818.png">
+
+<big><pre>
+[Mobile Bed and Breakfast (25)](https://retroachievements.org/achievement/170892)
+_Learn all 58 recipes_
+</pre></big>
+
 [**Step 1: Dummy Step**](#step-1-dummy-step--total-points-999)
 
 |Recipe|Where|
@@ -669,6 +664,13 @@ _Reach the final scenes with zero losses and without running from any battles_
 |Wholesome Pasta|Abend Bar|
 |Vegetable Sandwich|Garuna gate|
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191814.png">
+
+<big><pre>
+[Now We Eat What We Kill (5)](https://retroachievements.org/achievement/170888)
+_Learn 5 recipes_
+</pre></big>
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193491.png">
 
@@ -679,6 +681,25 @@ _Obtain Carnelia Chapter 1 from Rhett_
 
 [**Step 2: Dummy Step**](#step-1-dummy-step--total-points-999)
 
+|Recipe|Where|
+|:--|:--|
+|Milk Crepe| Abend Bar |
+|Red Tail Soup|Nebel valley hermit|
+|Abaddon Potluck| Nebel valley hermit |
+|Cheese Risotto| Kirsche Bar |
+|Mouthful Soup| Kirsche Bar |
+|Sweet Sponge Cake||
+|Floral Jelly||
+|Liberl Omelet||
+|Beast Steak||
+|Fried Eyes & Eggs||
+|Deep-Fried Smelt||
+|Boiled Miso Carp||
+|Grilled Rainbow||
+|Rockfish Skewer||
+|Salmon Meuniere||
+|Apple Ice Cream||
+|Fresh Juice||
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193492.png">
 
