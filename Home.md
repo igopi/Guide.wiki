@@ -193,8 +193,20 @@ _Open all orbment slots for Joshua_
 [Savor the Victories (10)](https://retroachievements.org/achievement/170900)
 _Open all orbment slots for Scherazard, Olivier, Agate, Kloe, and Tita._
 </pre></big>
-    
 
+- Scherazard : prologue, chapter 1
+- Olivier : chapter 1, final chapter
+- Agate : chapter 3
+- Kloe : chapter 2
+- Tita : chapter 3
+
+> if you unlock asap, the achievement will trigger when you join with Zane and Oliver in the final chapter
+
+You need to equip Estelle (specifically during the Jenis festival) with the information quartz (reward when you pass junior bracer rank 8)
+
+If you go to a full BP walkthrough you will miss 3 entries : 
+- first monster extermination (do a ng+ to have it)
+- two soldier if you are catch in Leiston fortress
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191903.png">
 
@@ -260,6 +272,13 @@ _Fill in all info for all 185 enemies in the Monsterpedia_
 [Pom Droppings (10)](https://retroachievements.org/achievement/172182)
 _Obtain a T-Anklet from a Shining Pom_
 </pre></big>
+
+You can find shining Pom : 
+- prologue : Milch road, last screen before checkpoint 
+- chapter 1 : west Bose road, last screen before Krone pass
+- chapter 2 : Gull Seaside Way, before Ruan
+- chapter 3 : Tratt Plain RD, screen south of the tower
+- final chapter : Erbe Scenic Route, screen with pillar
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193260.png">
 
