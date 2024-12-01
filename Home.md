@@ -443,12 +443,6 @@ _Complete the Prologue with zero losses and without running from any battles_
 
 [**Step 2: Chapter 1**](#step-2a-chapter-one--total-points-999)
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194926.png">
-
-<big><pre>
-[True Brights (Chapter 1) (10)](https://retroachievements.org/achievement/174909)
-_Complete Chapter 1 with zero losses and without running from any battles_
-</pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191867.png">
 
@@ -458,6 +452,13 @@ _Defeat the Capua siblings in the Sky Bandit Stronghold without anyone getting k
 </pre></big>
 
     
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191870.png">
+
+<big><pre>
+[Treasures of Bose (10)](https://retroachievements.org/achievement/170942)
+_Loot all chests in the Bose region (West Bose Highway, Ravennue Trail, Amberl Tower, Nebel Valley, Sky Bandit Stronghold, Krone Trail)_
+</pre></big>
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191869.png">
 
 <big><pre>
@@ -465,12 +466,11 @@ _Defeat the Capua siblings in the Sky Bandit Stronghold without anyone getting k
 _Complete Chapter 1 with at least 110 Bracer Points_
 </pre></big>
 
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191870.png">
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194926.png">
 
 <big><pre>
-[Treasures of Bose (10)](https://retroachievements.org/achievement/170942)
-_Loot all chests in the Bose region (West Bose Highway, Ravennue Trail, Amberl Tower, Nebel Valley, Sky Bandit Stronghold, Krone Trail)_
+[True Brights (Chapter 1) (10)](https://retroachievements.org/achievement/174909)
+_Complete Chapter 1 with zero losses and without running from any battles_
 </pre></big>
 
 [**Step 3: Chapter 2**](#step-3a-chapter-two--total-points-999)
@@ -489,14 +489,6 @@ _Help Agate defend Krone Pass Checkpoint without anyone getting knocked out_
 _Defeat the Raven Gang at the Ruan Warehouse District without anyone being knocked out or using S-Crafts_
 </pre></big>
    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191935.png">
-
-<big><pre>
-[On the Ruan (10)](https://retroachievements.org/achievement/171008)
-_Loot all chests in the Ruan region (Krone Trail, Manoria Byroad, Gull Seaside Way, Aurian Causeway, Sapphirl Tower, Old Schoolhouse)_
-</pre></big>
-
-25
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191937.png">
 
@@ -511,6 +503,15 @@ _Defeat the Black-Clad Soldiers without anyone getting knocked out or using S-Cr
 [Sweet Babies? (10)](https://retroachievements.org/achievement/172183)
 _Defeat Fango and Bronco without anyone getting knocked out or using S-Crafts_
 </pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191935.png">
+
+<big><pre>
+[On the Ruan (10)](https://retroachievements.org/achievement/171008)
+_Loot all chests in the Ruan region (Krone Trail, Manoria Byroad, Gull Seaside Way, Aurian Causeway, Sapphirl Tower, Old Schoolhouse)_
+</pre></big>
+
+25
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/192608.png">
@@ -531,14 +532,6 @@ _Complete Chapter 2 with zero losses and without running from any battles_
 [**Step 4: Chapter 3**](#step-4a-chapter-three--total-points-999)
 
    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193192.png">
-
-<big><pre>
-[Striking Gold (10)](https://retroachievements.org/achievement/172750)
-_Loot all chests in Zeiss (Kaldia Tunnel, Tratt Plains Rd, Soldat Army Road, Carnelia Tower, Kaldia Limestone Cave, Ritter Roadway)_
-</pre></big>
-
-43
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193193.png">
@@ -557,6 +550,15 @@ _Defeat the King Penguin and his minions without anyone being knocked out or usi
 </pre></big>
  
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193192.png">
+
+<big><pre>
+[Striking Gold (10)](https://retroachievements.org/achievement/172750)
+_Loot all chests in Zeiss (Kaldia Tunnel, Tratt Plains Rd, Soldat Army Road, Carnelia Tower, Kaldia Limestone Cave, Ritter Roadway)_
+</pre></big>
+
+43
+
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193258.png">
 
@@ -574,12 +576,6 @@ _Complete Chapter 3 with zero losses and without running from any battles_
 
 [**Step 5: Final chapter**](#step-5a-final-chapter--total-points-999)
    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194929.png">
-
-<big><pre>
-[True Brights (Final Chapter) (50)](https://retroachievements.org/achievement/174912)
-_Reach the final scenes with zero losses and without running from any battles_
-</pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193296.png">
 
@@ -635,11 +631,25 @@ _Defeat Lorence in Grancel Castle without anyone getting knocked out [Reload if 
 _Complete all four phases of the final battle without anyone getting knocked out or using S-Crafts_
 </pre></big>
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193333.png">
+
+<big><pre>
+[Treasures of the Capitol (25)](https://retroachievements.org/achievement/172954)
+_Loot all chests in Grancel (Erbe Scenic Route, Grancel Sewers, Sealed Area)_
+</pre></big>
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193567.png">
 
 <big><pre>
 [You Shine Like the Sun (50)](https://retroachievements.org/achievement/173149)
 _Reach the final scenes with 368 BP_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194929.png">
+
+<big><pre>
+[True Brights (Final Chapter) (50)](https://retroachievements.org/achievement/174912)
+_Reach the final scenes with zero losses and without running from any battles_
 </pre></big>
 
 # 6) Chapter Missable : Recipe and book
@@ -1298,17 +1308,6 @@ _Get to the cathedral without being spotted_
 </pre></big>
 
     
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193333.png">
-
-<big><pre>
-[Treasures of the Capitol (25)](https://retroachievements.org/achievement/172954)
-_Loot all chests in Grancel (Erbe Scenic Route, Grancel Sewers, Sealed Area)_
-</pre></big>
-
-
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193505.png">
 
 <big><pre>
@@ -1316,11 +1315,7 @@ _Loot all chests in Grancel (Erbe Scenic Route, Grancel Sewers, Sealed Area)_
 _Exterminate the Bone Fish lurking the sewers of Grancel [Report to Guild]_
 </pre></big>
 
-    
 
-    
-
-    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193564.png">
 
 <big><pre>
