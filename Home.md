@@ -459,6 +459,14 @@ _Defeat the Capua siblings in the Sky Bandit Stronghold without anyone getting k
 _Loot all chests in the Bose region (West Bose Highway, Ravennue Trail, Amberl Tower, Nebel Valley, Sky Bandit Stronghold, Krone Trail)_
 </pre></big>
 
+- west Bose highway : 1 chest
+- Ravennue trail : 4 chests
+- Nebel valley : 2 chests
+- Krone trail : 3 chests
+- Amberl Tower : 6 chests
+- Sky Bandits Hideout : 6 chests
+
+
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191869.png">
 
 <big><pre>
@@ -511,7 +519,15 @@ _Defeat Fango and Bronco without anyone getting knocked out or using S-Crafts_
 _Loot all chests in the Ruan region (Krone Trail, Manoria Byroad, Gull Seaside Way, Aurian Causeway, Sapphirl Tower, Old Schoolhouse)_
 </pre></big>
 
-25
+25 chests
+- Krone trail : 2 chests
+- Manoira Byroad : 1 chest
+- Gull Seaside Way : 8 chests
+- Aurian Causeway : 1 chest
+- Sapphirl Tower : 11 chests
+- Old Schoolhouse : 2 chests
+
+
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/192608.png">
@@ -557,7 +573,13 @@ _Defeat the King Penguin and his minions without anyone being knocked out or usi
 _Loot all chests in Zeiss (Kaldia Tunnel, Tratt Plains Rd, Soldat Army Road, Carnelia Tower, Kaldia Limestone Cave, Ritter Roadway)_
 </pre></big>
 
-43
+43 chests : 
+- Kaldia Tunnel : 7 chests
+- Tratt Plains Rd : 9 chests
+- Soldat Army Road : 4 chests
+- Carnelia Tower : 15 chests
+- Kaldia Limestone Cave : 7 chests
+- Ritter Roadway : 1 chest
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193258.png">
@@ -637,6 +659,11 @@ _Complete all four phases of the final battle without anyone getting knocked out
 [Treasures of the Capitol (25)](https://retroachievements.org/achievement/172954)
 _Loot all chests in Grancel (Erbe Scenic Route, Grancel Sewers, Sealed Area)_
 </pre></big>
+
+- Erbe Scenic Route : 5 chests
+- Grancel Sewers : west 5 + east 5 + north 4
+- Sealed Area : 1st 10 + 2nd 9 + 3rd 8 + 4th 13
+
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193567.png">
 
