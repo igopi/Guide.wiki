@@ -6,9 +6,9 @@ Replace this sentence by inserting a picture/banner of the game here for visual 
 |:--|:--|
 |Set Difficulty|Number between 1 to 10|
 |Approximate time to master|Time needed in hours|
-|Minimum numbers of playthroughs needed|If more than one, specify a reason (like difficulty)|
+|Minimum numbers of playthroughs needed|1 full, 1ng+ partial (full monster inventory + best weapons)|
 |Number of missable achievements|If the number is less than 5, specify the achievements|
-|Does difficulty affect achievements?|Yes/No/Not applicable|
+|Does difficulty affect achievements?|Not applicable|
 |Hardest achievement of the set|Achievement name here|
 
 # 2) Introduction
@@ -16,8 +16,6 @@ Replace this sentence by inserting a picture/banner of the game here for visual 
 In this section, you can give a short synopsis about the game, your feelings about the set, as well as placing credits to the achievement set makers if you so desire.
 
 # 3) Story Related
-
-[**Step 1: Dummy Step**](#step-1-dummy-step--total-points-999)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191608.png">
 
@@ -97,6 +95,13 @@ _Finish the Final Chapter_
 </pre></big>
 
 # 4) Global Missable
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193547.png">
+
+<big><pre>
+[The Payoff of Reading (25)](https://retroachievements.org/achievement/173128)
+_Have both Estelle and Joshua equipped with their best weapons (NG+ Required)_
+</pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191809.png">
 
@@ -400,7 +405,7 @@ For the true bright xxx achievement, you must not flee any battle or have a char
 If you do all quests (some has conditions for extra BP, check next part) you will have the top of the class at the end of the chapter.
 Check also the location of the chests.
 
-[**Step 1: Dummy Step**](#step-1-dummy-step--total-points-999)
+[**Step 1: Prologue**](#step-1a-prologue--total-points-999)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191807.png">
 
@@ -436,7 +441,7 @@ _Complete the Prologue with at least 50 Bracer Points_
 _Complete the Prologue with zero losses and without running from any battles_
 </pre></big>
 
-[**Step 2: Dummy Step**](#step-1-dummy-step--total-points-999)
+[**Step 2: Chapter 1**](#step-2a-chapter-one--total-points-999)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194926.png">
 
@@ -468,7 +473,7 @@ _Complete Chapter 1 with at least 110 Bracer Points_
 _Loot all chests in the Bose region (West Bose Highway, Ravennue Trail, Amberl Tower, Nebel Valley, Sky Bandit Stronghold, Krone Trail)_
 </pre></big>
 
-[**Step 3: Dummy Step**](#step-1-dummy-step--total-points-999)
+[**Step 3: Chapter 2**](#step-3a-chapter-two--total-points-999)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191900.png">
 
@@ -523,7 +528,7 @@ _Complete Chapter 2 with at least 195 BP_
 _Complete Chapter 2 with zero losses and without running from any battles_
 </pre></big>
 
-[**Step 4: Dummy Step**](#step-1-dummy-step--total-points-999)
+[**Step 4: Chapter 3**](#step-4a-chapter-three--total-points-999)
 
    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193192.png">
@@ -567,7 +572,7 @@ _Complete Chapter 3 with at least 250 BP_
 _Complete Chapter 3 with zero losses and without running from any battles_
 </pre></big>
 
-[**Step 5: Dummy Step**](#step-1-dummy-step--total-points-999)
+[**Step 5: Final chapter**](#step-5a-final-chapter--total-points-999)
    
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/194929.png">
 
@@ -638,8 +643,6 @@ _Reach the final scenes with 368 BP_
 </pre></big>
 
 # 6) Chapter Missable : Recipe and book
-
-
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191815.png">
 
@@ -679,7 +682,7 @@ _Learn all 58 recipes_
 _Obtain all 11 Carnelia books in a single playthrough [Purchases do NOT count]_
 </pre></big>
 
-[**Step 1: Dummy Step**](#step-1-dummy-step--total-points-999)
+[**Step 1: Prologue**](#step-1b-prologue--total-points-999)
 
 |Recipe|Where|
 |:--|:--|
@@ -707,7 +710,7 @@ _Learn 5 recipes_
 _Obtain Carnelia Chapter 1 from Rhett_
 </pre></big>
 
-[**Step 2: Dummy Step**](#step-1-dummy-step--total-points-999)
+[**Step 2: Chapter 1**](#step-2b-chapter-one--total-points-999)
 
 |Recipe|Where|
 |:--|:--|
@@ -752,7 +755,7 @@ _Obtain Carnelia Chapter 3 from Marco_
 _Obtain Carnelia Chapter 4 from Libro_
 </pre></big>
 
-[**Step 3: Dummy Step**](#step-1-dummy-step--total-points-999)
+[**Step 3: Chapter 2**](#step-2b-chapter-two--total-points-999)
 
 
     
@@ -763,7 +766,7 @@ _Obtain Carnelia Chapter 4 from Libro_
 _Obtain Carnelia Chapter 5 from Matilda_
 </pre></big>
 
-[**Step 4: Dummy Step**](#step-1-dummy-step--total-points-999)
+[**Step 4: Chapter 3**](#step-4b-chapter-three--total-points-999)
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193496.png">
 
@@ -780,7 +783,7 @@ _Obtain Carnelia Chapter 6 from Purity_
 _Obtain Carnelia Chapter 7 from Bruno_
 </pre></big>
 
-[**Step 5: Dummy Step**](#step-1-dummy-step--total-points-999)   
+[**Step 5: Final chapter**](#step-5b-final-chapter--total-points-999)   
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193498.png">
 
@@ -815,7 +818,7 @@ _Obtain the Carnelia Finale from Anton_
 
 # 7) Chapter Missable : Quest and event
 
-[**Step 1: Dummy Step**](#step-1-dummy-step--total-points-999)
+[**Step 1: Prologue**](#step-1c-prologue--total-points-999)
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191616.png">
 
@@ -929,7 +932,7 @@ _Escort Nial and Dorothy to Esmelas Tower and back to Rolent [Report to Guild]_
 
     
 
-[**Step 2: Dummy Step**](#step-1-dummy-step--total-points-999)    
+[**Step 2: Chapter 1**](#step-2c-chapter-one--total-points-999)    
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191827.png">
 
@@ -1028,7 +1031,7 @@ _Catch all five types of fish while passing the time in Valleria Shore_
 
     
 
-[**Step 3: Dummy Step**](#step-1-dummy-step--total-points-999) 
+[**Step 3: Chapter 2**](#step-3c-chapter-two--total-points-999) 
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191898.png">
 
@@ -1162,7 +1165,7 @@ _Exterminate the Jabba that's been spotted roving the Gull Seaside Way (Again!?)
 
     
 
-[**Step 4: Dummy Step**](#step-1-dummy-step--total-points-999)
+[**Step 4: Chapter 3**](#step-4c-chapter-three--total-points-999)
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/192891.png">
@@ -1272,7 +1275,7 @@ _Reach Major Cid without being spotted at Leiston Fortress_
 </pre></big>
 
 
-[**Step 5: Dummy Step**](#step-1-dummy-step--total-points-999)
+[**Step 5: Final chapter**](#step-5c-final-chapter--total-points-999)
 
     
 
@@ -1316,12 +1319,6 @@ _Exterminate the Bone Fish lurking the sewers of Grancel [Report to Guild]_
     
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193547.png">
-
-<big><pre>
-[The Payoff of Reading (25)](https://retroachievements.org/achievement/173128)
-_Have both Estelle and Joshua equipped with their best weapons (NG+ Required)_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193564.png">
