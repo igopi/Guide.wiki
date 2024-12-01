@@ -82,6 +82,20 @@ _Deliver supplies to Professor Russell_
 _Complete Chapter 3_
 </pre></big>
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193548.png">
+
+<big><pre>
+[Hostage Liberation (10)](https://retroachievements.org/achievement/173130)
+_Rescue the hostages being held outside of Grancel_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193566.png">
+
+<big><pre>
+[Turmoil in the Royal City (25)](https://retroachievements.org/achievement/173148)
+_Finish the Final Chapter_
+</pre></big>
+
 # 4) Global Missable
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191809.png">
@@ -122,8 +136,6 @@ _Win a total of 300 battles_
 [Monster Genocider (10)](https://retroachievements.org/achievement/170887)
 _Win a total of 500 battles_
 </pre></big>
-
-    
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/191819.png">
@@ -194,15 +206,10 @@ _Open all orbment slots for Joshua_
 _Open all orbment slots for Scherazard, Olivier, Agate, Kloe, and Tita._
 </pre></big>
 
-- Scherazard : prologue, chapter 1
-- Olivier : chapter 1, final chapter
-- Agate : chapter 3
-- Kloe : chapter 2
-- Tita : chapter 3
-
 > if you unlock asap, the achievement will trigger when you join with Zane and Oliver in the final chapter
 
-You need to equip Estelle (specifically during the Jenis festival) with the information quartz (reward when you pass junior bracer rank 8)
+You need to equip Estelle (specifically during the Jenis festival) with the information quartz (reward when you pass junior bracer rank 8). Switch to Joshua before entering the final room during the rescue hostage event. Switch again to Estelle before exiting the north Grancel sewer
+
 
 If you go to a full BP walkthrough you will miss 3 entries : 
 - first monster extermination (do a ng+ to have it)
@@ -287,72 +294,6 @@ You can find shining Pom :
 _Defeat 8 enemies with one attack_
 </pre></big>
 
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193331.png">
-
-<big><pre>
-[Avid Reader (25)](https://retroachievements.org/achievement/172953)
-_Obtain all 11 Carnelia books in a single playthrough [Purchases do NOT count]_
-</pre></big>
-
-    
-
-    
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193495.png">
-
-<big><pre>
-[Emissary of the Sabbath (5)](https://retroachievements.org/achievement/173115)
-_Obtain Carnelia Chapter 5 from Matilda_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193496.png">
-
-<big><pre>
-[Ascertaining the Inner Workings (5)](https://retroachievements.org/achievement/173116)
-_Obtain Carnelia Chapter 6 from Purity_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193497.png">
-
-<big><pre>
-[The Death of a Friend (5)](https://retroachievements.org/achievement/173117)
-_Obtain Carnelia Chapter 7 from Bruno_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193498.png">
-
-<big><pre>
-[In the Bowels of the Imperial City (10)](https://retroachievements.org/achievement/173118)
-_Obtain Carnelia Chapter 8 from Private Orta_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193499.png">
-
-<big><pre>
-[Carnelia (5)](https://retroachievements.org/achievement/173119)
-_Obtain Carnelia Chapter 9 from Private Selbourne_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193500.png">
-
-<big><pre>
-[The Last Stand (10)](https://retroachievements.org/achievement/173120)
-_Obtain Carnelia Chapter 10 from Ralph_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193501.png">
-
-<big><pre>
-[A Legacy Never to be Forgotten (10)](https://retroachievements.org/achievement/173121)
-_Obtain the Carnelia Finale from Anton_
-</pre></big>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193565.png">
 
@@ -635,6 +576,67 @@ _Complete Chapter 3 with zero losses and without running from any battles_
 _Reach the final scenes with zero losses and without running from any battles_
 </pre></big>
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193296.png">
+
+<big><pre>
+[Up-and-Comers (10)](https://retroachievements.org/achievement/172917)
+_Win your first match in the arena without anyone being knocked out or using S-Crafts_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193297.png">
+
+<big><pre>
+[Brace Yourself (10)](https://retroachievements.org/achievement/172918)
+_Win your second match in the arena without anyone being knocked out or using S-Crafts_
+</pre></big>
+
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193506.png">
+
+<big><pre>
+[Silver Will (10)](https://retroachievements.org/achievement/173127)
+_Take out Lorence and the Special Ops Soldiers without anyone getting knocked out or using S-Crafts_
+</pre></big>    
+   
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193549.png">
+
+<big><pre>
+[Stereotypical Femme Fatale (10)](https://retroachievements.org/achievement/173131)
+_Defeat Captain Amalthea without the use of arts and without anyone getting knocked out_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193550.png">
+
+<big><pre>
+[It's Not That You Don't Want To... (10)](https://retroachievements.org/achievement/173132)
+_Win the fight in the keep without harming Duke Dunan and without anyone getting knocked out_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193551.png">
+
+<big><pre>
+[Golden Wings (25)](https://retroachievements.org/achievement/173133)
+_Defeat Lorence in Grancel Castle without anyone getting knocked out [Reload if you fail]_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193563.png">
+
+<big><pre>
+[Au Revoir le Reverie (25)](https://retroachievements.org/achievement/173145)
+_Complete all four phases of the final battle without anyone getting knocked out or using S-Crafts_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193567.png">
+
+<big><pre>
+[You Shine Like the Sun (50)](https://retroachievements.org/achievement/173149)
+_Reach the final scenes with 368 BP_
+</pre></big>
+
 # 6) Chapter Missable : Recipe and book
 
 
@@ -668,6 +670,13 @@ _Learn 45 recipes_
 <big><pre>
 [Mobile Bed and Breakfast (25)](https://retroachievements.org/achievement/170892)
 _Learn all 58 recipes_
+</pre></big>
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193331.png">
+
+<big><pre>
+[Avid Reader (25)](https://retroachievements.org/achievement/172953)
+_Obtain all 11 Carnelia books in a single playthrough [Purchases do NOT count]_
 </pre></big>
 
 [**Step 1: Dummy Step**](#step-1-dummy-step--total-points-999)
@@ -743,6 +752,66 @@ _Obtain Carnelia Chapter 3 from Marco_
 _Obtain Carnelia Chapter 4 from Libro_
 </pre></big>
 
+[**Step 3: Dummy Step**](#step-1-dummy-step--total-points-999)
+
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193495.png">
+
+<big><pre>
+[Emissary of the Sabbath (5)](https://retroachievements.org/achievement/173115)
+_Obtain Carnelia Chapter 5 from Matilda_
+</pre></big>
+
+[**Step 4: Dummy Step**](#step-1-dummy-step--total-points-999)
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193496.png">
+
+<big><pre>
+[Ascertaining the Inner Workings (5)](https://retroachievements.org/achievement/173116)
+_Obtain Carnelia Chapter 6 from Purity_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193497.png">
+
+<big><pre>
+[The Death of a Friend (5)](https://retroachievements.org/achievement/173117)
+_Obtain Carnelia Chapter 7 from Bruno_
+</pre></big>
+
+[**Step 5: Dummy Step**](#step-1-dummy-step--total-points-999)   
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193498.png">
+
+<big><pre>
+[In the Bowels of the Imperial City (10)](https://retroachievements.org/achievement/173118)
+_Obtain Carnelia Chapter 8 from Private Orta_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193499.png">
+
+<big><pre>
+[Carnelia (5)](https://retroachievements.org/achievement/173119)
+_Obtain Carnelia Chapter 9 from Private Selbourne_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193500.png">
+
+<big><pre>
+[The Last Stand (10)](https://retroachievements.org/achievement/173120)
+_Obtain Carnelia Chapter 10 from Ralph_
+</pre></big>
+
+    
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193501.png">
+
+<big><pre>
+[A Legacy Never to be Forgotten (10)](https://retroachievements.org/achievement/173121)
+_Obtain the Carnelia Finale from Anton_
+</pre></big>
 
 # 7) Chapter Missable : Quest and event
 
@@ -1216,20 +1285,6 @@ _Exterminate the Scissor Hands lurking the sewers of Grancel [Report to Guild]_
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193296.png">
-
-<big><pre>
-[Up-and-Comers (10)](https://retroachievements.org/achievement/172917)
-_Win your first match in the arena without anyone being knocked out or using S-Crafts_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193297.png">
-
-<big><pre>
-[Brace Yourself (10)](https://retroachievements.org/achievement/172918)
-_Win your second match in the arena without anyone being knocked out or using S-Crafts_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193329.png">
@@ -1259,12 +1314,6 @@ _Exterminate the Bone Fish lurking the sewers of Grancel [Report to Guild]_
 </pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193506.png">
-
-<big><pre>
-[Silver Will (10)](https://retroachievements.org/achievement/173127)
-_Take out Lorence and the Special Ops Soldiers without anyone getting knocked out or using S-Crafts_
-</pre></big>
 
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193547.png">
@@ -1272,46 +1321,6 @@ _Take out Lorence and the Special Ops Soldiers without anyone getting knocked ou
 <big><pre>
 [The Payoff of Reading (25)](https://retroachievements.org/achievement/173128)
 _Have both Estelle and Joshua equipped with their best weapons (NG+ Required)_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193548.png">
-
-<big><pre>
-[Hostage Liberation (10)](https://retroachievements.org/achievement/173130)
-_Rescue the hostages being held outside of Grancel_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193549.png">
-
-<big><pre>
-[Stereotypical Femme Fatale (10)](https://retroachievements.org/achievement/173131)
-_Defeat Captain Amalthea without the use of arts and without anyone getting knocked out_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193550.png">
-
-<big><pre>
-[It's Not That You Don't Want To... (10)](https://retroachievements.org/achievement/173132)
-_Win the fight in the keep without harming Duke Dunan and without anyone getting knocked out_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193551.png">
-
-<big><pre>
-[Golden Wings (25)](https://retroachievements.org/achievement/173133)
-_Defeat Lorence in Grancel Castle without anyone getting knocked out [Reload if you fail]_
-</pre></big>
-
-    
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193563.png">
-
-<big><pre>
-[Au Revoir le Reverie (25)](https://retroachievements.org/achievement/173145)
-_Complete all four phases of the final battle without anyone getting knocked out or using S-Crafts_
 </pre></big>
 
     
@@ -1325,20 +1334,8 @@ _Detain a certain someone for another certain someone [Report to Guild]_
     
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193566.png">
-
-<big><pre>
-[Turmoil in the Royal City (25)](https://retroachievements.org/achievement/173148)
-_Finish the Final Chapter_
-</pre></big>
 
     
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/193567.png">
-
-<big><pre>
-[You Shine Like the Sun (50)](https://retroachievements.org/achievement/173149)
-_Reach the final scenes with 368 BP_
-</pre></big>
 
     
 
